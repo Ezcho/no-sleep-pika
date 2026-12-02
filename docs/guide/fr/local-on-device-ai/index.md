@@ -63,6 +63,8 @@ Guide du créateur de pika, documents officiels vérifiés le 22 octobre 2026. C
 
 - [Meta · Llama models](https://github.com/meta-llama/llama-models)
 
+[« Je te l’ai déjà dit » : pourquoi l’IA oublie-t-elle une consigne ? →](https://no-sleep-pika.online/guide/fr/why-ai-forgets-long-chats/)
+
 [Deux agents IA modifient les mêmes fichiers ? Séparez leurs dossiers. →](https://no-sleep-pika.online/guide/fr/parallel-ai-agents-git-worktree/)
 
 [Contrôlez votre Mac avec un QR : sessions, minuteurs et extinction depuis le téléphone →](https://no-sleep-pika.online/guide/fr/control-mac-from-phone-qr/)

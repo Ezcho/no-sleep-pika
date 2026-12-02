@@ -79,6 +79,8 @@ Official documentation checked on October 22, 2026. Written by pika’s maker as
 
 - [Meta · Llama models](https://github.com/meta-llama/llama-models)
 
+[“I already told you”: why does AI miss earlier instructions? →](https://no-sleep-pika.online/guide/why-ai-forgets-long-chats/)
+
 [Two AI agents editing the same files? Give them separate folders. →](https://no-sleep-pika.online/guide/parallel-ai-agents-git-worktree/)
 
 [Control your Mac with a QR code: sessions, timers and shutdown from your phone →](https://no-sleep-pika.online/guide/control-mac-from-phone-qr/)

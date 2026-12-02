@@ -76,6 +76,10 @@ Guía del creador de no-sleep-pika basada en la documentación oficial de Git. S
 
 - [Git · git-diff](https://git-scm.com/docs/git-diff)
 
+[«Ya te lo dije»: ¿por qué la IA pasa por alto instrucciones anteriores? →](https://no-sleep-pika.online/guide/es/why-ai-forgets-long-chats/)
+
+[La IA dijo «Terminado». ¿Por qué no funciona? →](https://no-sleep-pika.online/guide/es/ai-says-done-but-not-working/)
+
 Escrito por el creador de no-sleep-pika; incluye nuestra app.
 
 [Cómo evitar que tu Mac se duerma: modo cerrado, caffeinate y pika →](https://no-sleep-pika.online/guide/es/keep-mac-awake/)[Markdown](https://no-sleep-pika.online/guide/es/parallel-ai-agents-git-worktree/index.md)

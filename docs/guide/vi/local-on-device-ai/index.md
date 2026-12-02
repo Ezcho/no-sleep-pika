@@ -63,6 +63,8 @@ Hướng dẫn của người tạo pika, kiểm tra nguồn chính thức ngày
 
 - [Meta · Llama models](https://github.com/meta-llama/llama-models)
 
+[“Tôi đã nói rồi mà”: vì sao AI bỏ sót yêu cầu trước đó? →](https://no-sleep-pika.online/guide/vi/why-ai-forgets-long-chats/)
+
 [Hai tác nhân AI cùng sửa một tệp? Hãy tách thư mục trước. →](https://no-sleep-pika.online/guide/vi/parallel-ai-agents-git-worktree/)
 
 [Điều khiển Mac bằng QR: phiên, hẹn giờ và tắt máy từ điện thoại →](https://no-sleep-pika.online/guide/vi/control-mac-from-phone-qr/)

@@ -76,6 +76,10 @@ no-sleep-pikaの開発者がGit公式資料に基づいて書いた一般的な�
 
 - [Git · git-diff](https://git-scm.com/docs/git-diff)
 
+[「さっき伝えたのに」AIはなぜ前の条件を見落とす？ →](https://no-sleep-pika.online/guide/ja/why-ai-forgets-long-chats/)
+
+[AIは「完了」と言ったのに、なぜ動かない？ →](https://no-sleep-pika.online/guide/ja/ai-says-done-but-not-working/)
+
 pika開発者による、自社アプリを含む比較です。
 
 [Macをスリープさせない方法：クラムシェル・caffeinate・pika →](https://no-sleep-pika.online/guide/ja/keep-mac-awake/)[Markdown](https://no-sleep-pika.online/guide/ja/parallel-ai-agents-git-worktree/index.md)

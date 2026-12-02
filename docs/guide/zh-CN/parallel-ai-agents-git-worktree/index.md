@@ -76,6 +76,10 @@ pika 可根据会话设置和安全保护条件，帮助本地 AI 工作时让 M
 
 - [Git · git-diff](https://git-scm.com/docs/git-diff)
 
+[“我刚才说过了”：AI 为什么漏掉前面的要求？ →](https://no-sleep-pika.online/guide/zh-CN/why-ai-forgets-long-chats/)
+
+[AI 说“完成了”，为什么还是运行不了？ →](https://no-sleep-pika.online/guide/zh-CN/ai-says-done-but-not-working/)
+
 由 no-sleep-pika 开发者撰写，包含自家应用的比较。
 
 [让 Mac 不进入睡眠的方法：合盖模式、caffeinate 与 pika →](https://no-sleep-pika.online/guide/zh-CN/keep-mac-awake/)[Markdown](https://no-sleep-pika.online/guide/zh-CN/parallel-ai-agents-git-worktree/index.md)

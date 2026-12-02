@@ -76,6 +76,10 @@ no-sleep-pika के निर्माता का यह लेख Git के
 
 - [Git · git-diff](https://git-scm.com/docs/git-diff)
 
+[“मैंने पहले ही बताया था”: AI पुरानी शर्त क्यों भूल जाता है? →](https://no-sleep-pika.online/guide/hi/why-ai-forgets-long-chats/)
+
+[AI ने कहा “पूरा हो गया।” फिर भी काम क्यों नहीं करता? →](https://no-sleep-pika.online/guide/hi/ai-says-done-but-not-working/)
+
 no-sleep-pika निर्माता की अपनी ऐप सहित तुलना।
 
 [Mac को स्लीप में जाने से कैसे रोकें: क्लैमशेल, caffeinate और pika →](https://no-sleep-pika.online/guide/hi/keep-mac-awake/)[Markdown](https://no-sleep-pika.online/guide/hi/parallel-ai-agents-git-worktree/index.md)

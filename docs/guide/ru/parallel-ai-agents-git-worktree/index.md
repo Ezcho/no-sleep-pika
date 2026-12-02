@@ -76,6 +76,10 @@ pika помогает поддерживать бодрствование Mac в
 
 - [Git · git-diff](https://git-scm.com/docs/git-diff)
 
+[«Я уже говорил»: почему ИИ пропускает прежние указания? →](https://no-sleep-pika.online/guide/ru/why-ai-forgets-long-chats/)
+
+[ИИ сказал «Готово». Почему же ничего не работает? →](https://no-sleep-pika.online/guide/ru/ai-says-done-but-not-working/)
+
 Материал разработчика no-sleep-pika с описанием собственного приложения.
 
 [Как не дать Mac уснуть: закрытая крышка, caffeinate и pika →](https://no-sleep-pika.online/guide/ru/keep-mac-awake/)[Markdown](https://no-sleep-pika.online/guide/ru/parallel-ai-agents-git-worktree/index.md)

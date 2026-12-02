@@ -76,6 +76,10 @@ Panduan pembuat no-sleep-pika ini berdasarkan dokumentasi resmi Git. Pembahasan 
 
 - [Git · git-diff](https://git-scm.com/docs/git-diff)
 
+[“Tadi sudah saya bilang”: mengapa AI melewatkan instruksi lama? →](https://no-sleep-pika.online/guide/id/why-ai-forgets-long-chats/)
+
+[AI bilang “Selesai”. Mengapa tetap tidak berjalan? →](https://no-sleep-pika.online/guide/id/ai-says-done-but-not-working/)
+
 Ditulis oleh pembuat no-sleep-pika; mencakup aplikasi kami.
 
 [Cara menjaga Mac tetap aktif: clamshell, caffeinate, dan pika →](https://no-sleep-pika.online/guide/id/keep-mac-awake/)[Markdown](https://no-sleep-pika.online/guide/id/parallel-ai-agents-git-worktree/index.md)

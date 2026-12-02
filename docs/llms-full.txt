@@ -7266,6 +7266,8 @@ Official documentation checked on October 22, 2026. Written by pika’s maker as
 
 - [Meta · Llama models](https://github.com/meta-llama/llama-models)
 
+[“I already told you”: why does AI miss earlier instructions? →](https://no-sleep-pika.online/guide/why-ai-forgets-long-chats/)
+
 [Two AI agents editing the same files? Give them separate folders. →](https://no-sleep-pika.online/guide/parallel-ai-agents-git-worktree/)
 
 [Control your Mac with a QR code: sessions, timers and shutdown from your phone →](https://no-sleep-pika.online/guide/control-mac-from-phone-qr/)
@@ -7364,6 +7366,8 @@ pika는 AI 모델을 실행하거나 클라우드 AI를 로컬 AI로 바꾸는 �
 
 - [Meta · Llama models](https://github.com/meta-llama/llama-models)
 
+[“아까 말했잖아” — AI는 왜 이전 말을 놓칠까? →](https://no-sleep-pika.online/guide/ko/why-ai-forgets-long-chats/)
+
 [AI 에이전트 둘이 같은 파일을 고치면? 작업 폴더부터 나누세요 →](https://no-sleep-pika.online/guide/ko/parallel-ai-agents-git-worktree/)
 
 [QR 하나로 Mac을 제어하세요: 휴대폰에서 세션·타이머·종료까지 →](https://no-sleep-pika.online/guide/ko/control-mac-from-phone-qr/)
@@ -7439,6 +7443,8 @@ pika 制作者于2026年10月22日核对官方资料撰写。这是入门说明�
 - [Qwen · Run locally with Ollama](https://qwen.readthedocs.io/en/latest/run_locally/ollama.html)
 
 - [Meta · Llama models](https://github.com/meta-llama/llama-models)
+
+[“我刚才说过了”：AI 为什么漏掉前面的要求？ →](https://no-sleep-pika.online/guide/zh-CN/why-ai-forgets-long-chats/)
 
 [两个 AI 同时改同一份文件？先把工作文件夹分开 →](https://no-sleep-pika.online/guide/zh-CN/parallel-ai-agents-git-worktree/)
 
@@ -7516,6 +7522,8 @@ pika 製作者於2026年10月22日核對官方資料撰寫。本文是入門說�
 
 - [Meta · Llama models](https://github.com/meta-llama/llama-models)
 
+[「我剛才說過了」：AI 為什麼漏掉前面的要求？ →](https://no-sleep-pika.online/guide/zh-TW/why-ai-forgets-long-chats/)
+
 [兩個 AI 同時改同一份檔案？先把工作資料夾分開 →](https://no-sleep-pika.online/guide/zh-TW/parallel-ai-agents-git-worktree/)
 
 [用一個 QR Code 控制 Mac：手機管理工作階段、計時與關機 →](https://no-sleep-pika.online/guide/zh-TW/control-mac-from-phone-qr/)
@@ -7591,6 +7599,8 @@ Macが処理する仕事はスリープで止まったり遅れたりします�
 - [Qwen · Run locally with Ollama](https://qwen.readthedocs.io/en/latest/run_locally/ollama.html)
 
 - [Meta · Llama models](https://github.com/meta-llama/llama-models)
+
+[「さっき伝えたのに」AIはなぜ前の条件を見落とす？ →](https://no-sleep-pika.online/guide/ja/why-ai-forgets-long-chats/)
 
 [AIエージェント2つが同じファイルを編集？まず作業フォルダを分けよう →](https://no-sleep-pika.online/guide/ja/parallel-ai-agents-git-worktree/)
 
@@ -7668,6 +7678,8 @@ pika निर्माता की शुरुआती गाइड; आध�
 
 - [Meta · Llama models](https://github.com/meta-llama/llama-models)
 
+[“मैंने पहले ही बताया था”: AI पुरानी शर्त क्यों भूल जाता है? →](https://no-sleep-pika.online/guide/hi/why-ai-forgets-long-chats/)
+
 [दो AI एजेंट एक ही फ़ाइल बदल रहे हैं? पहले काम के फ़ोल्डर अलग करें। →](https://no-sleep-pika.online/guide/hi/parallel-ai-agents-git-worktree/)
 
 [एक QR से Mac नियंत्रित करें: फ़ोन से सेशन, टाइमर और शटडाउन →](https://no-sleep-pika.online/guide/hi/control-mac-from-phone-qr/)
@@ -7743,6 +7755,8 @@ Panduan pembuat pika, sumber resmi diperiksa 22 Oktober 2026. Bukan pengujian se
 - [Qwen · Run locally with Ollama](https://qwen.readthedocs.io/en/latest/run_locally/ollama.html)
 
 - [Meta · Llama models](https://github.com/meta-llama/llama-models)
+
+[“Tadi sudah saya bilang”: mengapa AI melewatkan instruksi lama? →](https://no-sleep-pika.online/guide/id/why-ai-forgets-long-chats/)
 
 [Dua agen AI mengedit berkas yang sama? Pisahkan foldernya dulu. →](https://no-sleep-pika.online/guide/id/parallel-ai-agents-git-worktree/)
 
@@ -7820,6 +7834,8 @@ Guía del creador de pika basada en documentos oficiales revisados el 22 de octu
 
 - [Meta · Llama models](https://github.com/meta-llama/llama-models)
 
+[«Ya te lo dije»: ¿por qué la IA pasa por alto instrucciones anteriores? →](https://no-sleep-pika.online/guide/es/why-ai-forgets-long-chats/)
+
 [¿Dos agentes de IA editando los mismos archivos? Separa sus carpetas. →](https://no-sleep-pika.online/guide/es/parallel-ai-agents-git-worktree/)
 
 [Controla tu Mac con un QR: sesiones, temporizadores y apagado desde el móvil →](https://no-sleep-pika.online/guide/es/control-mac-from-phone-qr/)
@@ -7895,6 +7911,8 @@ Guide du créateur de pika, documents officiels vérifiés le 22 octobre 2026. C
 - [Qwen · Run locally with Ollama](https://qwen.readthedocs.io/en/latest/run_locally/ollama.html)
 
 - [Meta · Llama models](https://github.com/meta-llama/llama-models)
+
+[« Je te l’ai déjà dit » : pourquoi l’IA oublie-t-elle une consigne ? →](https://no-sleep-pika.online/guide/fr/why-ai-forgets-long-chats/)
 
 [Deux agents IA modifient les mêmes fichiers ? Séparez leurs dossiers. →](https://no-sleep-pika.online/guide/fr/parallel-ai-agents-git-worktree/)
 
@@ -7972,6 +7990,8 @@ Einführung vom pika-Entwickler; offizielle Quellen am 22. Oktober 2026 geprüft
 
 - [Meta · Llama models](https://github.com/meta-llama/llama-models)
 
+[„Das habe ich doch gesagt“: Warum übersieht KI frühere Vorgaben? →](https://no-sleep-pika.online/guide/de/why-ai-forgets-long-chats/)
+
 [Zwei KI-Agenten ändern dieselben Dateien? Erst die Ordner trennen. →](https://no-sleep-pika.online/guide/de/parallel-ai-agents-git-worktree/)
 
 [Mac per QR steuern: Sitzungen, Timer und Ausschalten vom Smartphone →](https://no-sleep-pika.online/guide/de/control-mac-from-phone-qr/)
@@ -8047,6 +8067,8 @@ Guia do criador de pika; fontes oficiais verificadas em 22 de outubro de 2026. N
 - [Qwen · Run locally with Ollama](https://qwen.readthedocs.io/en/latest/run_locally/ollama.html)
 
 - [Meta · Llama models](https://github.com/meta-llama/llama-models)
+
+[“Eu já disse isso”: por que a IA perde instruções anteriores? →](https://no-sleep-pika.online/guide/pt-BR/why-ai-forgets-long-chats/)
 
 [Dois agentes de IA editando os mesmos arquivos? Separe as pastas. →](https://no-sleep-pika.online/guide/pt-BR/parallel-ai-agents-git-worktree/)
 
@@ -8124,6 +8146,8 @@ Claude Code работает с файлами и командами. Llama и Q
 
 - [Meta · Llama models](https://github.com/meta-llama/llama-models)
 
+[«Я уже говорил»: почему ИИ пропускает прежние указания? →](https://no-sleep-pika.online/guide/ru/why-ai-forgets-long-chats/)
+
 [Два ИИ-агента меняют одни файлы? Сначала разделите папки. →](https://no-sleep-pika.online/guide/ru/parallel-ai-agents-git-worktree/)
 
 [Управляйте Mac по QR: сеансы, таймеры и выключение с телефона →](https://no-sleep-pika.online/guide/ru/control-mac-from-phone-qr/)
@@ -8199,6 +8223,8 @@ Claude Code أداة للملفات والأوامر. Llama وQwen عائلتا�
 - [Qwen · Run locally with Ollama](https://qwen.readthedocs.io/en/latest/run_locally/ollama.html)
 
 - [Meta · Llama models](https://github.com/meta-llama/llama-models)
+
+[«لقد قلت ذلك من قبل»: لماذا يفوّت الذكاء الاصطناعي التعليمات السابقة؟ →](https://no-sleep-pika.online/guide/ar/why-ai-forgets-long-chats/)
 
 [وكيلان للذكاء الاصطناعي يعدّلان الملفات نفسها؟ افصل مجلدات العمل أولاً. →](https://no-sleep-pika.online/guide/ar/parallel-ai-agents-git-worktree/)
 
@@ -8276,6 +8302,8 @@ Hướng dẫn của người tạo pika, kiểm tra nguồn chính thức ngày
 
 - [Meta · Llama models](https://github.com/meta-llama/llama-models)
 
+[“Tôi đã nói rồi mà”: vì sao AI bỏ sót yêu cầu trước đó? →](https://no-sleep-pika.online/guide/vi/why-ai-forgets-long-chats/)
+
 [Hai tác nhân AI cùng sửa một tệp? Hãy tách thư mục trước. →](https://no-sleep-pika.online/guide/vi/parallel-ai-agents-git-worktree/)
 
 [Điều khiển Mac bằng QR: phiên, hẹn giờ và tắt máy từ điện thoại →](https://no-sleep-pika.online/guide/vi/control-mac-from-phone-qr/)
@@ -8351,6 +8379,8 @@ Claude Code เป็นเครื่องมือจัดการไฟ�
 - [Qwen · Run locally with Ollama](https://qwen.readthedocs.io/en/latest/run_locally/ollama.html)
 
 - [Meta · Llama models](https://github.com/meta-llama/llama-models)
+
+[“บอกไปแล้วไง” ทำไม AI ถึงพลาดเงื่อนไขก่อนหน้า? →](https://no-sleep-pika.online/guide/th/why-ai-forgets-long-chats/)
 
 [AI สองตัวแก้ไฟล์เดียวกัน? แยกโฟลเดอร์ทำงานก่อน →](https://no-sleep-pika.online/guide/th/parallel-ai-agents-git-worktree/)
 
@@ -9543,6 +9573,10 @@ This guide is written by the maker of no-sleep-pika. The workflow follows Git's 
 
 - [Git · git-diff](https://git-scm.com/docs/git-diff)
 
+[“I already told you”: why does AI miss earlier instructions? →](https://no-sleep-pika.online/guide/why-ai-forgets-long-chats/)
+
+[AI said “Done.” So why does nothing work? →](https://no-sleep-pika.online/guide/ai-says-done-but-not-working/)
+
 Written by the maker of no-sleep-pika; this comparison includes our own app.
 
 [How to keep your Mac awake: clamshell mode, caffeinate and pika →](https://no-sleep-pika.online/guide/keep-mac-awake/)[Markdown](https://no-sleep-pika.online/guide/parallel-ai-agents-git-worktree/index.md)
@@ -9627,6 +9661,10 @@ pika는 세션 설정과 안전 보호 조건에 따라 로컬 AI가 일하는 �
 - [Git · git-status](https://git-scm.com/docs/git-status)
 
 - [Git · git-diff](https://git-scm.com/docs/git-diff)
+
+[“아까 말했잖아” — AI는 왜 이전 말을 놓칠까? →](https://no-sleep-pika.online/guide/ko/why-ai-forgets-long-chats/)
+
+[AI가 “완료했습니다”라고 했는데, 왜 실행이 안 될까? →](https://no-sleep-pika.online/guide/ko/ai-says-done-but-not-working/)
 
 no-sleep-pika 제작자가 작성한 자사 앱 포함 비교 안내입니다.
 
@@ -9713,6 +9751,10 @@ pika 可根据会话设置和安全保护条件，帮助本地 AI 工作时让 M
 
 - [Git · git-diff](https://git-scm.com/docs/git-diff)
 
+[“我刚才说过了”：AI 为什么漏掉前面的要求？ →](https://no-sleep-pika.online/guide/zh-CN/why-ai-forgets-long-chats/)
+
+[AI 说“完成了”，为什么还是运行不了？ →](https://no-sleep-pika.online/guide/zh-CN/ai-says-done-but-not-working/)
+
 由 no-sleep-pika 开发者撰写，包含自家应用的比较。
 
 [让 Mac 不进入睡眠的方法：合盖模式、caffeinate 与 pika →](https://no-sleep-pika.online/guide/zh-CN/keep-mac-awake/)[Markdown](https://no-sleep-pika.online/guide/zh-CN/parallel-ai-agents-git-worktree/index.md)
@@ -9797,6 +9839,10 @@ pika 可依工作階段設定與安全保護條件，協助本機 AI 工作時�
 - [Git · git-status](https://git-scm.com/docs/git-status)
 
 - [Git · git-diff](https://git-scm.com/docs/git-diff)
+
+[「我剛才說過了」：AI 為什麼漏掉前面的要求？ →](https://no-sleep-pika.online/guide/zh-TW/why-ai-forgets-long-chats/)
+
+[AI 說「完成了」，為什麼還是跑不起來？ →](https://no-sleep-pika.online/guide/zh-TW/ai-says-done-but-not-working/)
 
 由 no-sleep-pika 開發者撰寫，包含自家產品。
 
@@ -9883,6 +9929,10 @@ no-sleep-pikaの開発者がGit公式資料に基づいて書いた一般的な�
 
 - [Git · git-diff](https://git-scm.com/docs/git-diff)
 
+[「さっき伝えたのに」AIはなぜ前の条件を見落とす？ →](https://no-sleep-pika.online/guide/ja/why-ai-forgets-long-chats/)
+
+[AIは「完了」と言ったのに、なぜ動かない？ →](https://no-sleep-pika.online/guide/ja/ai-says-done-but-not-working/)
+
 pika開発者による、自社アプリを含む比較です。
 
 [Macをスリープさせない方法：クラムシェル・caffeinate・pika →](https://no-sleep-pika.online/guide/ja/keep-mac-awake/)[Markdown](https://no-sleep-pika.online/guide/ja/parallel-ai-agents-git-worktree/index.md)
@@ -9967,6 +10017,10 @@ no-sleep-pika के निर्माता का यह लेख Git के
 - [Git · git-status](https://git-scm.com/docs/git-status)
 
 - [Git · git-diff](https://git-scm.com/docs/git-diff)
+
+[“मैंने पहले ही बताया था”: AI पुरानी शर्त क्यों भूल जाता है? →](https://no-sleep-pika.online/guide/hi/why-ai-forgets-long-chats/)
+
+[AI ने कहा “पूरा हो गया।” फिर भी काम क्यों नहीं करता? →](https://no-sleep-pika.online/guide/hi/ai-says-done-but-not-working/)
 
 no-sleep-pika निर्माता की अपनी ऐप सहित तुलना।
 
@@ -10053,6 +10107,10 @@ Panduan pembuat no-sleep-pika ini berdasarkan dokumentasi resmi Git. Pembahasan 
 
 - [Git · git-diff](https://git-scm.com/docs/git-diff)
 
+[“Tadi sudah saya bilang”: mengapa AI melewatkan instruksi lama? →](https://no-sleep-pika.online/guide/id/why-ai-forgets-long-chats/)
+
+[AI bilang “Selesai”. Mengapa tetap tidak berjalan? →](https://no-sleep-pika.online/guide/id/ai-says-done-but-not-working/)
+
 Ditulis oleh pembuat no-sleep-pika; mencakup aplikasi kami.
 
 [Cara menjaga Mac tetap aktif: clamshell, caffeinate, dan pika →](https://no-sleep-pika.online/guide/id/keep-mac-awake/)[Markdown](https://no-sleep-pika.online/guide/id/parallel-ai-agents-git-worktree/index.md)
@@ -10137,6 +10195,10 @@ Guía del creador de no-sleep-pika basada en la documentación oficial de Git. S
 - [Git · git-status](https://git-scm.com/docs/git-status)
 
 - [Git · git-diff](https://git-scm.com/docs/git-diff)
+
+[«Ya te lo dije»: ¿por qué la IA pasa por alto instrucciones anteriores? →](https://no-sleep-pika.online/guide/es/why-ai-forgets-long-chats/)
+
+[La IA dijo «Terminado». ¿Por qué no funciona? →](https://no-sleep-pika.online/guide/es/ai-says-done-but-not-working/)
 
 Escrito por el creador de no-sleep-pika; incluye nuestra app.
 
@@ -10223,6 +10285,10 @@ Ce guide du créateur de no-sleep-pika suit les documents officiels de Git. Il c
 
 - [Git · git-diff](https://git-scm.com/docs/git-diff)
 
+[« Je te l’ai déjà dit » : pourquoi l’IA oublie-t-elle une consigne ? →](https://no-sleep-pika.online/guide/fr/why-ai-forgets-long-chats/)
+
+[L’IA dit « Terminé ». Alors pourquoi rien ne fonctionne ? →](https://no-sleep-pika.online/guide/fr/ai-says-done-but-not-working/)
+
 Rédigé par le créateur de no-sleep-pika ; présente notre app.
 
 [Empêcher un Mac de se mettre en veille : écran fermé, caffeinate et pika →](https://no-sleep-pika.online/guide/fr/keep-mac-awake/)[Markdown](https://no-sleep-pika.online/guide/fr/parallel-ai-agents-git-worktree/index.md)
@@ -10307,6 +10373,10 @@ Dieser Leitfaden vom Hersteller von no-sleep-pika folgt der offiziellen Git-Doku
 - [Git · git-status](https://git-scm.com/docs/git-status)
 
 - [Git · git-diff](https://git-scm.com/docs/git-diff)
+
+[„Das habe ich doch gesagt“: Warum übersieht KI frühere Vorgaben? →](https://no-sleep-pika.online/guide/de/why-ai-forgets-long-chats/)
+
+[Die KI sagt „Fertig“. Warum funktioniert es trotzdem nicht? →](https://no-sleep-pika.online/guide/de/ai-says-done-but-not-working/)
 
 Vom no-sleep-pika-Entwickler verfasst; enthält unsere eigene App.
 
@@ -10393,6 +10463,10 @@ Guia do criador do no-sleep-pika baseado na documentação oficial do Git. Trata
 
 - [Git · git-diff](https://git-scm.com/docs/git-diff)
 
+[“Eu já disse isso”: por que a IA perde instruções anteriores? →](https://no-sleep-pika.online/guide/pt-BR/why-ai-forgets-long-chats/)
+
+[A IA disse “Pronto”. Por que ainda não funciona? →](https://no-sleep-pika.online/guide/pt-BR/ai-says-done-but-not-working/)
+
 Escrito pelo criador de no-sleep-pika; inclui nosso app.
 
 [Como manter o Mac acordado: modo clamshell, caffeinate e pika →](https://no-sleep-pika.online/guide/pt-BR/keep-mac-awake/)[Markdown](https://no-sleep-pika.online/guide/pt-BR/parallel-ai-agents-git-worktree/index.md)
@@ -10477,6 +10551,10 @@ pika помогает поддерживать бодрствование Mac в
 - [Git · git-status](https://git-scm.com/docs/git-status)
 
 - [Git · git-diff](https://git-scm.com/docs/git-diff)
+
+[«Я уже говорил»: почему ИИ пропускает прежние указания? →](https://no-sleep-pika.online/guide/ru/why-ai-forgets-long-chats/)
+
+[ИИ сказал «Готово». Почему же ничего не работает? →](https://no-sleep-pika.online/guide/ru/ai-says-done-but-not-working/)
 
 Материал разработчика no-sleep-pika с описанием собственного приложения.
 
@@ -10563,6 +10641,10 @@ git diff --cached
 
 - [Git · git-diff](https://git-scm.com/docs/git-diff)
 
+[«لقد قلت ذلك من قبل»: لماذا يفوّت الذكاء الاصطناعي التعليمات السابقة؟ →](https://no-sleep-pika.online/guide/ar/why-ai-forgets-long-chats/)
+
+[قال الذكاء الاصطناعي «تمّ». فلماذا لا يعمل؟ →](https://no-sleep-pika.online/guide/ar/ai-says-done-but-not-working/)
+
 مقارنة كتبها مطور no-sleep-pika وتشمل تطبيقه.
 
 [كيف تمنع Mac من السكون: وضع الغطاء المغلق وcaffeinate وpika →](https://no-sleep-pika.online/guide/ar/keep-mac-awake/)[Markdown](https://no-sleep-pika.online/guide/ar/parallel-ai-agents-git-worktree/index.md)
@@ -10647,6 +10729,10 @@ Bài viết của nhà phát triển no-sleep-pika dựa trên tài liệu Git c
 - [Git · git-status](https://git-scm.com/docs/git-status)
 
 - [Git · git-diff](https://git-scm.com/docs/git-diff)
+
+[“Tôi đã nói rồi mà”: vì sao AI bỏ sót yêu cầu trước đó? →](https://no-sleep-pika.online/guide/vi/why-ai-forgets-long-chats/)
+
+[AI nói “Xong rồi”. Sao vẫn không chạy? →](https://no-sleep-pika.online/guide/vi/ai-says-done-but-not-working/)
 
 Do nhà phát triển no-sleep-pika viết, có giới thiệu ứng dụng của mình.
 
@@ -10733,6 +10819,2204 @@ pika ช่วยให้ Mac ตื่นระหว่าง AI ทำงา
 
 - [Git · git-diff](https://git-scm.com/docs/git-diff)
 
+[“บอกไปแล้วไง” ทำไม AI ถึงพลาดเงื่อนไขก่อนหน้า? →](https://no-sleep-pika.online/guide/th/why-ai-forgets-long-chats/)
+
+[AI บอกว่า “เสร็จแล้ว” ทำไมยังใช้งานไม่ได้? →](https://no-sleep-pika.online/guide/th/ai-says-done-but-not-working/)
+
 เขียนโดยผู้พัฒนา no-sleep-pika และแนะนำแอปของตนเอง
 
 [วิธีทำให้ Mac ไม่พักเครื่อง: clamshell, caffeinate และ pika →](https://no-sleep-pika.online/guide/th/keep-mac-awake/)[Markdown](https://no-sleep-pika.online/guide/th/parallel-ai-agents-git-worktree/index.md)
+
+
+---
+
+Source: https://no-sleep-pika.online/guide/why-ai-forgets-long-chats/
+Language: en
+
+AI GUIDE · 2026-12-02
+
+# “I already told you”: why does AI miss earlier instructions?
+
+A long chat is not a guarantee that every earlier detail will guide the next answer. Keep the current goal and decisions easy to find, and carry a short handoff when you start again.
+
+## The chat is saved. Is the instruction still in view?
+
+You asked for a one-page proposal and later got a five-page draft. Before repeating the entire conversation, restate the current goal and the rule that was missed: “One page. Keep the agreed audience. Shorten the draft without adding sections.” Then check the next result.
+
+A missed instruction does not prove the chat is too long. Conflicting requests, an unclear goal, missing files, or a simple model error can also be involved. There is no universal message count at which you must restart.
+
+Keep the current decisions easy to find. Concept illustration, not an app feature.
+
+## Three things that look like memory
+
+The visible chat history is the record you can open. The current context is the material supplied to the model for this response. A product's saved memory or project notes are another mechanism. Their inclusion and retrieval depend on the tool; a file existing somewhere does not mean the model has read it.
+
+## Why adding more text may not help
+
+Anthropic describes context as a limited resource and discusses compaction, structured notes, and retrieving relevant information for long tasks. A summary can leave out a detail, and a long input can make relevant information harder to use. This is background on agent design, not proof that every long conversation fails or that every chat product handles history the same way.
+
+[Anthropic · Effective context engineering for AI agents](https://www.anthropic.com/research/effective-context-engineering-for-ai-agents)
+
+## Stay in this chat or start a new one?
+
+Continue when the goal is unchanged and a brief correction restores the right direction. Consider a new chat when the goal has changed substantially or old decisions keep competing with new ones. Starting over is not a cure by itself: bring the latest decisions and the actual files or accessible links. Remove obsolete instructions rather than copying every rejected idea.
+
+## A handoff you can copy
+
+The following is our suggested handoff, not a product command or an official required format. Fill it with the current state, label uncertainty, and remove secrets. “Done” should point to a file, result, or check, so the next assistant can distinguish completed work from a plan.
+
+```
+Goal:
+Latest decisions:
+Must not change:
+Completed work and evidence:
+Remaining work / next step:
+Relevant files or accessible links:
+Unknowns / items not yet checked:
+Before starting: restate the goal and constraints; identify missing access.
+```
+
+## Check that the handoff worked
+
+First ask the receiving assistant to restate the goal, constraints, and next step, and to identify anything it cannot access. Correct omissions before giving it a large task. A plausible restatement is not proof of file access: ask it to inspect the relevant material. Review the next small result against the stated constraint, such as one page or a working link.
+
+Sources and scope
+
+This article is written by no-sleep-pika. The cited Anthropic article supports the context-management background; the proposal example, restart guidance, and handoff below are our practical suggestions. Product memory and file access vary. This is not an endorsement by an AI provider, and pika does not repair a model's memory.
+
+- [Anthropic · Effective context engineering for AI agents](https://www.anthropic.com/research/effective-context-engineering-for-ai-agents)
+
+[AI said “Done.” So why does nothing work? →](https://no-sleep-pika.online/guide/ai-says-done-but-not-working/)
+
+An independent guide from the maker of no-sleep-pika.
+
+[Two AI agents editing files? Separate their working folders. →](https://no-sleep-pika.online/guide/parallel-ai-agents-git-worktree/)[Markdown](https://no-sleep-pika.online/guide/why-ai-forgets-long-chats/index.md)
+
+
+---
+
+Source: https://no-sleep-pika.online/guide/ko/why-ai-forgets-long-chats/
+Language: ko
+
+AI GUIDE · 2026-12-02
+
+# “아까 말했잖아” — AI는 왜 이전 말을 놓칠까?
+
+채팅이 남아 있다고 이전의 모든 조건이 다음 답변에 반영되는 것은 아닙니다. 지금의 목표와 결정을 정리하고, 새 채팅에는 짧은 인계 메모를 가져가세요.
+
+## 기록은 있는데, 왜 조건을 놓칠까요?
+
+“제안서는 한 페이지로”라고 부탁했는데, 어느새 다섯 페이지짜리 초안이 나왔습니다. 처음부터 모든 설명을 반복하기 전에 현재 목표와 빠진 조건부터 짚어보세요. “한 페이지 분량이야. 합의한 독자는 유지하고, 새 항목을 추가하지 말고 줄여줘.” 다음 결과에서 실제로 지켜졌는지 확인합니다.
+
+조건을 놓쳤다고 반드시 채팅 길이가 원인인 것은 아닙니다. 서로 충돌하는 요청, 불분명한 목표, 빠진 파일, 모델의 실수도 원인일 수 있어요. 몇 번 대화하면 무조건 새 채팅을 열어야 한다는 공통 기준은 없습니다.
+
+지금 필요한 결정을 찾기 쉽게 정리하세요. 앱 기능을 묘사한 화면이 아닌 개념 삽화입니다.
+
+## 기억처럼 보이는 세 가지를 구분하세요
+
+화면에 보이는 ‘채팅 기록’은 내가 다시 열어볼 수 있는 대화입니다. ‘현재 문맥’은 이번 답변을 만들 때 모델에 제공된 자료이고요. 제품이 따로 저장하는 기억이나 프로젝트 메모는 또 다른 기능입니다. 무엇을 가져와 쓰는지는 도구마다 다릅니다. 파일이 어딘가에 있다는 사실만으로 AI가 읽었다고 볼 수는 없습니다.
+
+## 설명을 더 붙이는 것만으로 해결되지 않을 때
+
+Anthropic은 문맥을 한정된 자원으로 설명하고, 긴 작업에 요약·구조화된 메모·필요한 자료 가져오기를 활용하는 방법을 소개합니다. 요약 과정에서 세부 조건이 빠지거나, 자료가 길어져 중요한 정보를 활용하기 어려워질 수 있다는 뜻입니다. 모든 긴 대화가 실패한다거나 모든 서비스가 같은 방식으로 기록을 처리한다는 의미는 아닙니다.
+
+[Anthropic · Effective context engineering for AI agents](https://www.anthropic.com/research/effective-context-engineering-for-ai-agents)
+
+## 같은 채팅을 쓸까, 새로 시작할까?
+
+목표가 같고 짧게 바로잡았을 때 다시 잘 진행된다면 같은 채팅을 이어가도 됩니다. 목표가 크게 바뀌었거나 예전 결정과 새 결정이 계속 섞인다면 새 채팅을 고려하세요. 새로 연다는 사실만으로 해결되지는 않습니다. 최신 결정과 실제 파일 또는 접근 가능한 링크를 함께 전달하고, 폐기한 아이디어는 덜어내세요.
+
+## 복사해서 쓰는 인계 메모
+
+아래는 그대로 고쳐 쓸 수 있는 인계 양식입니다. 특정 제품의 명령어나 공식 필수 형식은 아닙니다. 현재 상태만 적고, 모르는 것은 모른다고 표시하며 비밀정보는 빼세요. ‘완료’에는 파일이나 확인 결과를 붙이면 다음 AI가 계획과 실행을 구분하기 쉽습니다.
+
+```
+목표:
+최신 결정:
+바꾸면 안 되는 조건:
+완료한 일과 확인 근거:
+남은 일 / 다음 단계:
+관련 파일 또는 접근 가능한 링크:
+모르는 내용 / 아직 확인하지 못한 것:
+시작 전: 목표와 조건을 다시 설명하고, 접근할 수 없는 자료를 알려줘.
+```
+
+## 인계가 됐는지 작은 결과로 확인하세요
+
+새 채팅에서는 먼저 목표·지켜야 할 조건·다음 할 일을 다시 설명하고, 접근하지 못하는 자료가 있는지 알려달라고 하세요. 빠진 내용부터 바로잡은 뒤 일을 맡깁니다. 그럴듯하게 요약했다고 파일을 읽었다는 증거는 아니므로, 관련 자료도 실제로 확인하게 하세요. 이어서 만든 작은 결과가 한 페이지 분량이나 작동하는 링크 같은 조건을 충족하는지 확인합니다.
+
+공식 자료와 이 글의 범위
+
+이 글은 no-sleep-pika 제작자가 작성했습니다. Anthropic 자료는 문맥 관리의 배경을 뒷받침하며, 제안서 사례와 채팅 전환 기준·인계 양식은 이 글의 실용적인 제안입니다. 제품별 기억·파일 접근 방식은 다릅니다. AI 제공자의 공식 추천이 아니며 pika가 모델의 기억을 복구하는 기능을 제공한다는 뜻도 아닙니다.
+
+- [Anthropic · Effective context engineering for AI agents](https://www.anthropic.com/research/effective-context-engineering-for-ai-agents)
+
+[AI가 “완료했습니다”라고 했는데, 왜 실행이 안 될까? →](https://no-sleep-pika.online/guide/ko/ai-says-done-but-not-working/)
+
+no-sleep-pika 제작자가 작성한 독립적인 AI 활용 안내입니다.
+
+[AI 에이전트 둘이 같은 파일을 고치면? 작업 폴더부터 나누세요 →](https://no-sleep-pika.online/guide/ko/parallel-ai-agents-git-worktree/)[Markdown](https://no-sleep-pika.online/guide/ko/why-ai-forgets-long-chats/index.md)
+
+
+---
+
+Source: https://no-sleep-pika.online/guide/zh-CN/why-ai-forgets-long-chats/
+Language: zh-CN
+
+AI GUIDE · 2026-12-02
+
+# “我刚才说过了”：AI 为什么漏掉前面的要求？
+
+聊天记录还在，不代表每个旧要求都会用于下一次回答。整理当前目标和决定，换聊天时带上一份简短交接说明。
+
+## 记录还在，条件怎么丢了？
+
+你要的是一页提案，AI却写了五页。先重申当前要求：“保持约定的读者，不增加新章节，缩成一页。”再检查结果，不必立即重贴全部对话。
+
+原因不一定是对话太长，也可能是指令冲突、目标不清、缺少文件或模型出错。不存在聊到固定次数就必须重开的通用规则。
+
+让当前决定更容易找到。这是概念插图，不是应用功能。
+
+## 分清三种“记忆”
+
+聊天记录是你能打开的历史；当前上下文是生成这次回答时提供给模型的信息；产品保存的记忆或项目笔记则是另一种机制。读取方式因工具而异。文件存在，不等于AI已经读过。
+
+## 为什么加更多文字未必有用
+
+Anthropic把上下文视为有限资源，介绍了摘要、结构化笔记和按需获取信息等方法。摘要可能漏掉细节，过长的输入也可能让重要信息难以利用。这不代表所有长对话都会失败，或所有产品都以相同方式处理历史。
+
+[Anthropic · Effective context engineering for AI agents](https://www.anthropic.com/research/effective-context-engineering-for-ai-agents)
+
+## 继续聊，还是新开聊天？
+
+目标没变、简短纠正就能恢复方向时，可以继续。目标明显变化，或新旧决定反复混杂时，可以考虑新聊天。但重开本身不是解决办法：要带上最新决定、实际文件或可访问链接，并删去已放弃的方案。
+
+## 可复制的交接模板
+
+以下是本文建议的模板，不是产品命令。填写当前状态，明确未知项，删去秘密信息。“完成”要附成果或检查依据，避免把计划当成已经执行。
+
+```
+目标：
+最新决定：
+不能更改的条件：
+已完成的工作及证据：
+剩余工作／下一步：
+相关文件或可访问链接：
+未知内容／尚未检查的事项：
+开始前请复述目标和限制，并指出无法访问的材料。
+```
+
+## 用一个小结果检查交接
+
+先让接手的AI复述目标、限制和下一步，指出无法访问的材料。流畅的复述不能证明文件已被读取。让它检查相关资料，再用一个小结果确认是否满足一页篇幅等条件。
+
+资料与范围
+
+本文由no-sleep-pika制作方撰写。Anthropic资料用于解释上下文管理，示例和交接模板是本文建议。产品行为各不相同；这不是AI厂商的推荐，也不表示pika可以修复模型记忆。
+
+- [Anthropic · Effective context engineering for AI agents](https://www.anthropic.com/research/effective-context-engineering-for-ai-agents)
+
+[AI 说“完成了”，为什么还是运行不了？ →](https://no-sleep-pika.online/guide/zh-CN/ai-says-done-but-not-working/)
+
+no-sleep-pika制作方撰写的独立AI使用指南。
+
+[两个AI同时改文件？先分开工作文件夹 →](https://no-sleep-pika.online/guide/zh-CN/parallel-ai-agents-git-worktree/)[Markdown](https://no-sleep-pika.online/guide/zh-CN/why-ai-forgets-long-chats/index.md)
+
+
+---
+
+Source: https://no-sleep-pika.online/guide/zh-TW/why-ai-forgets-long-chats/
+Language: zh-TW
+
+AI GUIDE · 2026-12-02
+
+# 「我剛才說過了」：AI 為什麼漏掉前面的要求？
+
+聊天紀錄還在，不代表每個舊要求都會用於下一次回答。整理目前的目標與決定，換聊天室時帶上一份簡短交接說明。
+
+## 紀錄還在，條件怎麼不見了？
+
+你要的是一頁提案，AI卻寫了五頁。先重申目前要求：「維持約定的讀者，不加新章節，縮成一頁。」再檢查結果，不必立刻重貼全部對話。
+
+原因不一定是對話太長，也可能是指令衝突、目標不清、缺少檔案或模型出錯。沒有聊到固定次數就一定要重開的通用規則。
+
+讓目前的決定更容易找到。這是概念插圖，不是應用程式功能。
+
+## 分清三種「記憶」
+
+聊天紀錄是你能開啟的歷史；目前的上下文是產生這次回答時提供給模型的資訊；產品保存的記憶或專案筆記是另一種機制。讀取方式依工具而異。檔案存在，不等於AI已經讀過。
+
+## 為什麼增加文字未必有用
+
+Anthropic將上下文視為有限資源，介紹摘要、結構化筆記與按需取得資訊的方法。摘要可能漏掉細節，較長的輸入也可能讓重要資訊難以運用。這不代表所有長對話都會失敗，也不代表所有產品都用相同方式處理歷史。
+
+[Anthropic · Effective context engineering for AI agents](https://www.anthropic.com/research/effective-context-engineering-for-ai-agents)
+
+## 繼續聊，還是開新對話？
+
+目標沒變、簡短修正就能回到正軌時，可以繼續。目標大幅改變，或新舊決定反覆混雜時，可考慮新對話。但重開本身不是解方：帶上最新決定、實際檔案或可存取連結，並移除已放棄的方案。
+
+## 可以複製的交接範本
+
+以下是本文建議的範本，不是產品指令。填入目前狀態，標明未知項，刪去機密資訊。「完成」要附成果或檢查依據，避免把計畫誤當成已經執行。
+
+```
+目標：
+最新決定：
+不可更改的條件：
+已完成的工作與證據：
+剩餘工作／下一步：
+相關檔案或可存取連結：
+未知內容／尚未確認的事項：
+開始前請重述目標與限制，並指出無法存取的資料。
+```
+
+## 用一個小成果確認交接
+
+先請接手的AI重述目標、限制與下一步，指出無法存取的資料。流暢的重述不能證明已讀取檔案。請它檢查相關資料，再用一個小成果確認是否符合一頁篇幅等條件。
+
+資料與範圍
+
+本文由no-sleep-pika製作方撰寫。Anthropic資料用於說明上下文管理，案例與交接範本是本文建議。各產品行為不同；這不是AI業者的推薦，也不表示pika能修復模型記憶。
+
+- [Anthropic · Effective context engineering for AI agents](https://www.anthropic.com/research/effective-context-engineering-for-ai-agents)
+
+[AI 說「完成了」，為什麼還是跑不起來？ →](https://no-sleep-pika.online/guide/zh-TW/ai-says-done-but-not-working/)
+
+no-sleep-pika製作方撰寫的獨立AI使用指南。
+
+[兩個AI同時改檔案？先分開工作資料夾 →](https://no-sleep-pika.online/guide/zh-TW/parallel-ai-agents-git-worktree/)[Markdown](https://no-sleep-pika.online/guide/zh-TW/why-ai-forgets-long-chats/index.md)
+
+
+---
+
+Source: https://no-sleep-pika.online/guide/ja/why-ai-forgets-long-chats/
+Language: ja
+
+AI GUIDE · 2026-12-02
+
+# 「さっき伝えたのに」AIはなぜ前の条件を見落とす？
+
+履歴が残っていても、すべての条件が次の回答に反映されるとは限りません。現在の目標と決定を整理し、新しいチャットには短い引き継ぎを渡しましょう。
+
+## 履歴にあるのに条件を忘れる？
+
+「提案書は1ページ」と頼んだのに5ページになったら、まず現在の条件を言い直しましょう。「対象読者はそのまま、新しい項目を増やさず1ページに縮めて」。その後の結果を確認します。
+
+長さだけが原因とは限りません。矛盾する指示、不明確な目標、見えない資料、モデルの誤りもあり得ます。何回話したら必ず再開する、という共通の回数はありません。
+
+現在の決定を見つけやすく整理しましょう。アプリ機能ではなく概念のイラストです。
+
+## 「記憶」に見える3つのもの
+
+チャット履歴は自分が開ける記録、現在の文脈は今回の回答時にモデルへ渡された情報です。製品が保存する記憶やプロジェクトのメモは別の仕組みです。取り込み方は製品によって異なり、ファイルが存在するだけで読まれたとは言えません。
+
+## 説明を足すだけでは解決しない理由
+
+Anthropicは文脈を限られた資源と捉え、長い作業で要約、構造化したメモ、必要な情報の取得を活用する方法を説明しています。要約で条件が抜けたり、長い入力で重要な情報を使いにくくなったりする場合があります。すべての長い会話が失敗する、全製品が同じ方式だ、という意味ではありません。
+
+[Anthropic · Effective context engineering for AI agents](https://www.anthropic.com/research/effective-context-engineering-for-ai-agents)
+
+## 同じチャットを続けるか、新しくするか
+
+目標が同じで短い訂正が効くなら続けて構いません。目標が大きく変わったり、新旧の決定が混ざり続けたりするなら新しいチャットを検討します。ただし再開だけでは解決しません。最新の決定と実際のファイルやアクセス可能なリンクを渡し、却下した案は減らしましょう。
+
+## コピーできる引き継ぎメモ
+
+以下はこのガイドが提案する書式で、製品のコマンドではありません。現状を書き、不明点を明示し、秘密情報を除きます。「完了」には成果や確認結果を添え、予定と実行済みを区別します。
+
+```
+目標：
+最新の決定：
+変更しない条件：
+完了した作業と根拠：
+残作業／次の一歩：
+関連ファイルまたはアクセス可能なリンク：
+不明点／未確認事項：
+開始前に目標と条件を説明し直し、アクセスできない資料を教えてください。
+```
+
+## 小さな成果で確かめる
+
+最初に目標、制約、次の作業を説明し直してもらい、アクセスできない資料を尋ねます。自然な要約だけでは資料を読んだ証拠になりません。資料の確認を依頼し、続く小さな成果が1ページなどの条件を満たすか確かめましょう。
+
+出典と対象範囲
+
+no-sleep-pikaによる独立した記事です。Anthropic資料は文脈管理の背景を支え、事例や引き継ぎ書式は本記事の提案です。製品ごとに挙動は異なります。AI提供者の推薦ではなく、pikaがモデルの記憶を修復するという意味でもありません。
+
+- [Anthropic · Effective context engineering for AI agents](https://www.anthropic.com/research/effective-context-engineering-for-ai-agents)
+
+[AIは「完了」と言ったのに、なぜ動かない？ →](https://no-sleep-pika.online/guide/ja/ai-says-done-but-not-working/)
+
+no-sleep-pikaの開発者による独立したAI活用ガイドです。
+
+[2つのAIが同じファイルを編集？作業フォルダを分けよう →](https://no-sleep-pika.online/guide/ja/parallel-ai-agents-git-worktree/)[Markdown](https://no-sleep-pika.online/guide/ja/why-ai-forgets-long-chats/index.md)
+
+
+---
+
+Source: https://no-sleep-pika.online/guide/hi/why-ai-forgets-long-chats/
+Language: hi
+
+AI GUIDE · 2026-12-02
+
+# “मैंने पहले ही बताया था”: AI पुरानी शर्त क्यों भूल जाता है?
+
+चैट का इतिहास सुरक्षित होने का अर्थ यह नहीं कि हर बात अगले उत्तर में इस्तेमाल होगी। मौजूदा लक्ष्य साफ करें और नई चैट में छोटा हस्तांतरण नोट दें।
+
+## इतिहास है, फिर शर्त क्यों छूटी?
+
+आपने एक पन्ने का प्रस्ताव माँगा, लेकिन पाँच पन्ने मिले। पहले शर्त दोहराएँ: “तय पाठक वही रहें; नया खंड जोड़े बिना इसे एक पन्ने में छोटा करो।” फिर अगला नतीजा देखें।
+
+कारण केवल लंबी चैट नहीं होता। विरोधी निर्देश, अस्पष्ट लक्ष्य, अनुपलब्ध फ़ाइल या मॉडल की गलती भी संभव है। संदेशों की ऐसी कोई तय संख्या नहीं जिसके बाद हर चैट फिर शुरू करनी पड़े।
+
+मौजूदा फैसले आसानी से मिलने लायक रखें। यह विचार का चित्र है, ऐप की सुविधा नहीं।
+
+## याददाश्त जैसी दिखने वाली तीन चीजें
+
+दिखने वाला इतिहास वह रिकॉर्ड है जिसे आप खोल सकते हैं। मौजूदा संदर्भ वह सामग्री है जो इस उत्तर के लिए मॉडल को दी गई है। उत्पाद की सहेजी याददाश्त या परियोजना नोट अलग व्यवस्था हैं। उनका इस्तेमाल उत्पाद पर निर्भर है। फ़ाइल मौजूद होने का अर्थ यह नहीं कि AI ने उसे पढ़ लिया।
+
+## ज़्यादा लिखना हमेशा मदद नहीं करता
+
+Anthropic संदर्भ को सीमित संसाधन मानता है और सारांश, व्यवस्थित नोट तथा ज़रूरी जानकारी खोजने के तरीके बताता है। सारांश में बारीक शर्त छूट सकती है; लंबी सामग्री में अहम बात का इस्तेमाल कठिन हो सकता है। इसका अर्थ यह नहीं कि हर लंबी चैट विफल होगी या सभी उत्पाद इतिहास एक जैसे सँभालते हैं।
+
+[Anthropic · Effective context engineering for AI agents](https://www.anthropic.com/research/effective-context-engineering-for-ai-agents)
+
+## इसी चैट में रहें या नई खोलें?
+
+लक्ष्य वही हो और छोटी सुधार-सूचना से काम चल जाए तो जारी रखें। लक्ष्य बहुत बदल जाए या पुराने और नए फैसले मिलते रहें तो नई चैट पर विचार करें। केवल फिर शुरू करना समाधान नहीं: नए फैसले, वास्तविक फ़ाइल या खुलने वाले लिंक दें और रद्द विचार हटाएँ।
+
+## कॉपी करने योग्य हस्तांतरण नोट
+
+नीचे दिया प्रारूप हमारा सुझाव है, उत्पाद का आदेश नहीं। वर्तमान स्थिति लिखें, अनजान बातें बताएँ और गोपनीय जानकारी हटाएँ। “पूरा” के साथ फ़ाइल या जाँच का प्रमाण दें ताकि योजना और किए गए काम अलग रहें।
+
+```
+लक्ष्य:
+नवीनतम फैसले:
+न बदलने वाली शर्तें:
+पूरा काम और प्रमाण:
+बाकी काम / अगला कदम:
+संबंधित फ़ाइल या खुलने वाले लिंक:
+अनजान बातें / अभी न जाँचे गए बिंदु:
+शुरू करने से पहले: लक्ष्य और सीमाएँ दोहराएँ, अनुपलब्ध सामग्री बताएँ।
+```
+
+## छोटे नतीजे से जाँचें
+
+नए सहायक से लक्ष्य, सीमाएँ और अगला कदम दोहराने तथा अनुपलब्ध सामग्री बताने को कहें। अच्छा सारांश फ़ाइल पढ़ने का प्रमाण नहीं है। सामग्री की जाँच करवाएँ और छोटे नतीजे में देखें कि एक पन्ने जैसी शर्त पूरी हुई या नहीं।
+
+स्रोत और दायरा
+
+यह no-sleep-pika का स्वतंत्र लेख है। Anthropic का स्रोत संदर्भ की पृष्ठभूमि देता है; उदाहरण और प्रारूप हमारे सुझाव हैं। उत्पादों का व्यवहार अलग है। यह AI प्रदाता की अनुशंसा नहीं और pika मॉडल की याददाश्त ठीक नहीं करता।
+
+- [Anthropic · Effective context engineering for AI agents](https://www.anthropic.com/research/effective-context-engineering-for-ai-agents)
+
+[AI ने कहा “पूरा हो गया।” फिर भी काम क्यों नहीं करता? →](https://no-sleep-pika.online/guide/hi/ai-says-done-but-not-working/)
+
+no-sleep-pika के निर्माता की स्वतंत्र AI मार्गदर्शिका।
+
+[दो AI एक ही फ़ाइल बदल रहे हैं? काम के फ़ोल्डर अलग करें। →](https://no-sleep-pika.online/guide/hi/parallel-ai-agents-git-worktree/)[Markdown](https://no-sleep-pika.online/guide/hi/why-ai-forgets-long-chats/index.md)
+
+
+---
+
+Source: https://no-sleep-pika.online/guide/id/why-ai-forgets-long-chats/
+Language: id
+
+AI GUIDE · 2026-12-02
+
+# “Tadi sudah saya bilang”: mengapa AI melewatkan instruksi lama?
+
+Riwayat yang tersimpan tidak menjamin setiap detail dipakai pada jawaban berikutnya. Ringkas tujuan terkini dan bawa catatan serah terima saat membuka chat baru.
+
+## Riwayat ada, tetapi syaratnya terlewat?
+
+Anda meminta proposal satu halaman, tetapi mendapat lima. Tegaskan dulu syarat terkini: “Pertahankan pembaca yang disepakati dan ringkas jadi satu halaman tanpa bagian baru.” Lalu periksa hasilnya.
+
+Panjang chat belum tentu penyebabnya. Instruksi bertentangan, tujuan kabur, berkas tak tersedia, atau kesalahan model juga mungkin. Tidak ada jumlah pesan universal yang mengharuskan mulai ulang.
+
+Buat keputusan terkini mudah ditemukan. Ilustrasi konsep, bukan fitur aplikasi.
+
+## Tiga hal yang tampak seperti ingatan
+
+Riwayat chat adalah catatan yang dapat Anda buka. Konteks saat ini adalah bahan yang diberikan kepada model untuk jawaban ini. Ingatan tersimpan dan catatan proyek adalah mekanisme lain yang bergantung pada produk. Adanya berkas tidak berarti AI sudah membacanya.
+
+## Menambah teks belum tentu membantu
+
+Anthropic membahas konteks sebagai sumber daya terbatas serta penggunaan ringkasan, catatan terstruktur, dan pengambilan informasi yang relevan. Ringkasan bisa kehilangan detail; masukan panjang dapat membuat informasi penting sulit digunakan. Ini tidak berarti semua chat panjang gagal atau semua produk mengolah riwayat dengan cara sama.
+
+[Anthropic · Effective context engineering for AI agents](https://www.anthropic.com/research/effective-context-engineering-for-ai-agents)
+
+## Lanjutkan atau buka chat baru?
+
+Lanjutkan jika tujuan tetap dan koreksi singkat membantu. Pertimbangkan chat baru jika tujuan banyak berubah atau keputusan lama terus bercampur dengan yang baru. Mulai ulang saja tidak cukup: sertakan keputusan terkini, berkas asli atau tautan yang dapat diakses, dan buang ide yang ditolak.
+
+## Catatan yang bisa disalin
+
+Templat berikut adalah saran kami, bukan perintah produk. Isi keadaan terkini, tandai yang belum diketahui, dan hapus rahasia. Sertakan berkas atau pemeriksaan untuk klaim “selesai” agar rencana berbeda dari pekerjaan yang benar-benar dilakukan.
+
+```
+Tujuan:
+Keputusan terkini:
+Syarat yang tidak boleh diubah:
+Pekerjaan selesai dan buktinya:
+Pekerjaan tersisa / langkah berikut:
+Berkas atau tautan yang dapat diakses:
+Hal yang belum diketahui / diperiksa:
+Sebelum mulai: ulangi tujuan dan batasan serta sebutkan akses yang belum tersedia.
+```
+
+## Periksa lewat hasil kecil
+
+Minta asisten baru mengulang tujuan, batasan, dan langkah selanjutnya serta menyebut bahan yang tidak dapat diakses. Ringkasan yang meyakinkan bukan bukti bahwa berkas telah dibaca. Minta pemeriksaan bahan, lalu nilai hasil kecil terhadap syarat seperti panjang satu halaman.
+
+Sumber dan cakupan
+
+Artikel independen no-sleep-pika. Sumber Anthropic mendukung latar konteks; contoh dan templat adalah saran editorial kami. Perilaku produk berbeda. Ini bukan dukungan penyedia AI dan pika tidak memperbaiki ingatan model.
+
+- [Anthropic · Effective context engineering for AI agents](https://www.anthropic.com/research/effective-context-engineering-for-ai-agents)
+
+[AI bilang “Selesai”. Mengapa tetap tidak berjalan? →](https://no-sleep-pika.online/guide/id/ai-says-done-but-not-working/)
+
+Panduan independen dari pembuat no-sleep-pika.
+
+[Dua agen AI mengedit berkas? Pisahkan folder kerjanya. →](https://no-sleep-pika.online/guide/id/parallel-ai-agents-git-worktree/)[Markdown](https://no-sleep-pika.online/guide/id/why-ai-forgets-long-chats/index.md)
+
+
+---
+
+Source: https://no-sleep-pika.online/guide/es/why-ai-forgets-long-chats/
+Language: es
+
+AI GUIDE · 2026-12-02
+
+# «Ya te lo dije»: ¿por qué la IA pasa por alto instrucciones anteriores?
+
+Guardar una conversación no garantiza que cada detalle guíe la siguiente respuesta. Resume el objetivo actual y lleva una nota de traspaso al abrir otro chat.
+
+## El historial está ahí, ¿y la condición?
+
+Pediste una propuesta de una página y recibiste cinco. Repite primero la condición actual: «Mantén el público acordado y reduce a una página sin añadir secciones». Después revisa el resultado.
+
+La longitud no es la única explicación: puede haber instrucciones contradictorias, un objetivo ambiguo, archivos ausentes o un error del modelo. No hay un número universal de mensajes que obligue a reiniciar.
+
+Facilita encontrar las decisiones actuales. Ilustración conceptual, no una función de la app.
+
+## Tres cosas que parecen memoria
+
+El historial visible es el registro que puedes abrir. El contexto actual es la información entregada al modelo para esta respuesta. La memoria guardada o las notas del proyecto son mecanismos distintos y dependen del producto. Que exista un archivo no significa que la IA lo haya leído.
+
+## Más texto no siempre ayuda
+
+Anthropic describe el contexto como un recurso limitado y propone resúmenes, notas estructuradas y recuperación de información pertinente. Un resumen puede omitir detalles y un texto largo puede dificultar su uso. No implica que todos los chats largos fallen ni que todos los productos traten el historial igual.
+
+[Anthropic · Effective context engineering for AI agents](https://www.anthropic.com/research/effective-context-engineering-for-ai-agents)
+
+## ¿Seguir o abrir otro chat?
+
+Continúa si el objetivo sigue igual y una corrección breve funciona. Considera otro chat si el objetivo cambió mucho o se mezclan decisiones viejas y nuevas. Reiniciar no basta: lleva las decisiones vigentes y los archivos o enlaces accesibles; descarta ideas abandonadas.
+
+## Una nota que puedes copiar
+
+Esta plantilla es una sugerencia nuestra, no un comando del producto. Escribe el estado actual, señala incertidumbres y elimina secretos. Acompaña «terminado» con un archivo o una comprobación para distinguir planes y trabajo ejecutado.
+
+```
+Objetivo:
+Decisiones vigentes:
+Condiciones que no deben cambiar:
+Trabajo terminado y pruebas:
+Trabajo pendiente / siguiente paso:
+Archivos o enlaces accesibles:
+Dudas / puntos sin comprobar:
+Antes de empezar: reformula objetivo y límites e indica qué material no puedes abrir.
+```
+
+## Comprueba el traspaso con un resultado pequeño
+
+Pide al nuevo asistente que reformule objetivo, límites y siguiente paso, e indique qué material no puede abrir. Un resumen convincente no demuestra acceso a los archivos. Pídele que los revise y comprueba un resultado pequeño frente a la condición de una página, por ejemplo.
+
+Fuentes y alcance
+
+Guía independiente de no-sleep-pika. La fuente de Anthropic respalda la explicación del contexto; los ejemplos y la plantilla son propuestas editoriales. El comportamiento depende del producto. No implica respaldo del proveedor ni que pika repare la memoria del modelo.
+
+- [Anthropic · Effective context engineering for AI agents](https://www.anthropic.com/research/effective-context-engineering-for-ai-agents)
+
+[La IA dijo «Terminado». ¿Por qué no funciona? →](https://no-sleep-pika.online/guide/es/ai-says-done-but-not-working/)
+
+Guía independiente del creador de no-sleep-pika.
+
+[¿Dos agentes editan archivos? Separa sus carpetas de trabajo. →](https://no-sleep-pika.online/guide/es/parallel-ai-agents-git-worktree/)[Markdown](https://no-sleep-pika.online/guide/es/why-ai-forgets-long-chats/index.md)
+
+
+---
+
+Source: https://no-sleep-pika.online/guide/fr/why-ai-forgets-long-chats/
+Language: fr
+
+AI GUIDE · 2026-12-02
+
+# « Je te l’ai déjà dit » : pourquoi l’IA oublie-t-elle une consigne ?
+
+Un historique conservé ne garantit pas que chaque détail guide la réponse suivante. Clarifiez l’objectif actuel et préparez une courte note avant de changer de conversation.
+
+## L’historique est là, mais la consigne ?
+
+Vous demandez une proposition d’une page et en recevez cinq. Rappelez d’abord la contrainte : « Garde le public convenu et réduis à une page sans ajouter de sections. » Vérifiez ensuite le résultat.
+
+La longueur n’est pas forcément la cause : consignes contradictoires, objectif flou, fichiers manquants ou erreur du modèle sont aussi possibles. Aucun nombre universel de messages n’impose de recommencer.
+
+Rendez les décisions actuelles faciles à retrouver. Illustration conceptuelle, pas une fonction de l’application.
+
+## Trois notions derrière le mot mémoire
+
+L’historique visible est le registre que vous pouvez ouvrir. Le contexte actuel est l’information fournie au modèle pour cette réponse. La mémoire enregistrée ou les notes de projet sont d’autres mécanismes, variables selon le produit. Un fichier existant n’est pas forcément un fichier lu.
+
+## Ajouter du texte ne suffit pas toujours
+
+Anthropic présente le contexte comme une ressource limitée et décrit résumés, notes structurées et récupération des informations utiles. Un résumé peut perdre un détail, et un long contenu compliquer son exploitation. Cela ne signifie ni que tout long échange échoue, ni que tous les produits gèrent l’historique de la même façon.
+
+[Anthropic · Effective context engineering for AI agents](https://www.anthropic.com/research/effective-context-engineering-for-ai-agents)
+
+## Continuer ou ouvrir une nouvelle conversation ?
+
+Continuez si le but est inchangé et qu’une courte correction suffit. Envisagez un nouveau chat si le but change beaucoup ou si anciennes et nouvelles décisions se mélangent. Repartir ne suffit pas : fournissez les décisions actuelles, les vrais fichiers ou des liens accessibles, en écartant les pistes abandonnées.
+
+## Une note de transmission à copier
+
+Ce modèle est une suggestion de cet article, pas une commande du produit. Notez l’état actuel, les incertitudes, et retirez les secrets. Reliez « terminé » à un fichier ou à une vérification pour distinguer intention et réalisation.
+
+```
+Objectif :
+Dernières décisions :
+Contraintes à conserver :
+Travail terminé et éléments de preuve :
+Travail restant / prochaine étape :
+Fichiers ou liens accessibles :
+Inconnues / points non vérifiés :
+Avant de commencer : reformule l’objectif et les contraintes, puis signale les accès manquants.
+```
+
+## Vérifier avec un petit résultat
+
+Demandez au nouvel assistant de reformuler objectif, contraintes et prochaine étape, et de signaler les documents inaccessibles. Un résumé convaincant ne prouve pas l’accès aux fichiers. Faites vérifier les documents, puis un petit résultat concret, comme le respect d’une page.
+
+Sources et portée
+
+Article indépendant de no-sleep-pika. Anthropic étaye l’explication du contexte ; exemples et modèle sont nos suggestions. Les fonctions varient selon le produit. Aucune recommandation du fournisseur n’est sous-entendue, et pika ne répare pas la mémoire du modèle.
+
+- [Anthropic · Effective context engineering for AI agents](https://www.anthropic.com/research/effective-context-engineering-for-ai-agents)
+
+[L’IA dit « Terminé ». Alors pourquoi rien ne fonctionne ? →](https://no-sleep-pika.online/guide/fr/ai-says-done-but-not-working/)
+
+Un guide indépendant du créateur de no-sleep-pika.
+
+[Deux agents modifient les mêmes fichiers ? Séparez leurs dossiers. →](https://no-sleep-pika.online/guide/fr/parallel-ai-agents-git-worktree/)[Markdown](https://no-sleep-pika.online/guide/fr/why-ai-forgets-long-chats/index.md)
+
+
+---
+
+Source: https://no-sleep-pika.online/guide/de/why-ai-forgets-long-chats/
+Language: de
+
+AI GUIDE · 2026-12-02
+
+# „Das habe ich doch gesagt“: Warum übersieht KI frühere Vorgaben?
+
+Ein gespeicherter Chat garantiert nicht, dass jedes Detail die nächste Antwort prägt. Halte aktuelle Ziele fest und nimm beim Wechsel eine kurze Übergabe mit.
+
+## Der Verlauf ist da – die Vorgabe auch?
+
+Du wolltest einen einseitigen Vorschlag und bekommst fünf Seiten. Wiederhole zuerst die aktuelle Vorgabe: „Behalte die vereinbarte Zielgruppe und kürze ohne neue Abschnitte auf eine Seite.“ Prüfe dann das Ergebnis.
+
+Die Länge muss nicht schuld sein. Widersprüche, unklare Ziele, fehlende Dateien oder Modellfehler kommen ebenfalls infrage. Es gibt keine allgemeine Zahl von Nachrichten, nach der ein Neustart nötig ist.
+
+Halte aktuelle Entscheidungen leicht auffindbar. Konzeptillustration, keine App-Funktion.
+
+## Drei verschiedene Arten von „Gedächtnis“
+
+Der sichtbare Verlauf ist das Protokoll, das du öffnen kannst. Der aktuelle Kontext ist das Material für diese Antwort. Gespeicherte Erinnerungen oder Projektnotizen sind weitere, produktabhängige Mechanismen. Eine vorhandene Datei ist nicht automatisch eine gelesene Datei.
+
+## Mehr Text hilft nicht immer
+
+Anthropic beschreibt Kontext als begrenzte Ressource und behandelt Zusammenfassungen, strukturierte Notizen und gezieltes Abrufen von Informationen. Zusammenfassungen können Details verlieren; lange Eingaben können wichtige Informationen schwerer nutzbar machen. Das bedeutet nicht, dass jeder lange Chat scheitert oder alle Produkte gleich arbeiten.
+
+[Anthropic · Effective context engineering for AI agents](https://www.anthropic.com/research/effective-context-engineering-for-ai-agents)
+
+## Weiterreden oder neu anfangen?
+
+Bleibe im Chat, wenn das Ziel gleich bleibt und eine kurze Korrektur hilft. Erwäge einen neuen, wenn sich das Ziel stark ändert oder alte und neue Entscheidungen durcheinandergeraten. Ein Neustart allein hilft nicht: Übergib aktuelle Entscheidungen und echte Dateien oder zugängliche Links, ohne verworfene Ideen mitzuschleppen.
+
+## Eine Übergabe zum Kopieren
+
+Die Vorlage ist unser Vorschlag, kein Produktbefehl. Beschreibe den Istzustand, kennzeichne Unbekanntes und entferne Geheimnisse. Verknüpfe „erledigt“ mit einer Datei oder Prüfung, damit Planung und Ausführung unterscheidbar bleiben.
+
+```
+Ziel:
+Aktuelle Entscheidungen:
+Unveränderliche Vorgaben:
+Erledigte Arbeit und Nachweise:
+Offene Arbeit / nächster Schritt:
+Dateien oder zugängliche Links:
+Unbekanntes / noch nicht geprüft:
+Vor dem Start: Ziel und Grenzen wiedergeben und fehlende Zugriffe nennen.
+```
+
+## Mit einem kleinen Ergebnis prüfen
+
+Lass Ziel, Grenzen und nächsten Schritt wiedergeben und fehlenden Zugriff nennen. Eine plausible Zusammenfassung beweist keinen Dateizugriff. Lass die Unterlagen tatsächlich prüfen und kontrolliere danach ein kleines Ergebnis, etwa den Umfang von einer Seite.
+
+Quellen und Geltungsbereich
+
+Unabhängiger Beitrag von no-sleep-pika. Anthropic belegt den Hintergrund; Beispiele und Vorlage sind unsere Vorschläge. Produktfunktionen unterscheiden sich. Dies ist keine Empfehlung eines KI-Anbieters, und pika repariert kein Modellgedächtnis.
+
+- [Anthropic · Effective context engineering for AI agents](https://www.anthropic.com/research/effective-context-engineering-for-ai-agents)
+
+[Die KI sagt „Fertig“. Warum funktioniert es trotzdem nicht? →](https://no-sleep-pika.online/guide/de/ai-says-done-but-not-working/)
+
+Ein unabhängiger Leitfaden des Herstellers von no-sleep-pika.
+
+[Zwei KI-Agenten bearbeiten Dateien? Trenne ihre Arbeitsordner. →](https://no-sleep-pika.online/guide/de/parallel-ai-agents-git-worktree/)[Markdown](https://no-sleep-pika.online/guide/de/why-ai-forgets-long-chats/index.md)
+
+
+---
+
+Source: https://no-sleep-pika.online/guide/pt-BR/why-ai-forgets-long-chats/
+Language: pt-BR
+
+AI GUIDE · 2026-12-02
+
+# “Eu já disse isso”: por que a IA perde instruções anteriores?
+
+O histórico salvo não garante que cada detalhe oriente a próxima resposta. Organize o objetivo atual e leve uma nota curta ao começar outra conversa.
+
+## O histórico existe, mas e a instrução?
+
+Você pediu uma proposta de uma página e recebeu cinco. Primeiro repita a condição atual: “Mantenha o público combinado e reduza para uma página sem acrescentar seções”. Depois confira o resultado.
+
+O tamanho da conversa não é necessariamente a causa. Instruções conflitantes, objetivo vago, arquivos ausentes ou erro do modelo também podem explicar. Não existe um número universal de mensagens para recomeçar.
+
+Deixe as decisões atuais fáceis de encontrar. Ilustração conceitual, não uma função do app.
+
+## Três coisas que parecem memória
+
+O histórico visível é o registro que você pode abrir. O contexto atual é o material fornecido ao modelo para esta resposta. Memórias salvas e notas de projeto são outros mecanismos, que variam conforme o produto. Um arquivo existir não significa que a IA o leu.
+
+## Mais texto nem sempre resolve
+
+A Anthropic descreve contexto como recurso limitado e aborda resumos, notas estruturadas e busca de informações relevantes. Um resumo pode perder detalhes; uma entrada extensa pode dificultar o uso do que importa. Isso não significa que toda conversa longa falhe ou que todos os produtos processem o histórico da mesma forma.
+
+[Anthropic · Effective context engineering for AI agents](https://www.anthropic.com/research/effective-context-engineering-for-ai-agents)
+
+## Continuar ou abrir outra conversa?
+
+Continue quando o objetivo não mudou e uma correção curta funciona. Considere outra conversa se o objetivo mudou muito ou decisões antigas se misturam às novas. Recomeçar sozinho não resolve: leve decisões atuais, arquivos reais ou links acessíveis e retire ideias descartadas.
+
+## Uma passagem de contexto para copiar
+
+Este modelo é uma sugestão nossa, não um comando de produto. Registre o estado atual, indique incertezas e retire segredos. Associe “concluído” a um arquivo ou verificação para distinguir planos de execução.
+
+```
+Objetivo:
+Decisões atuais:
+Condições que não podem mudar:
+Trabalho concluído e evidências:
+Pendências / próximo passo:
+Arquivos ou links acessíveis:
+Dúvidas / pontos não verificados:
+Antes de começar: repita objetivo e restrições e indique os acessos que faltam.
+```
+
+## Confira com um resultado pequeno
+
+Peça ao novo assistente que repita objetivo, restrições e próximo passo, apontando materiais inacessíveis. Um resumo convincente não prova acesso aos arquivos. Solicite a leitura deles e confira um resultado pequeno, como respeitar uma página.
+
+Fontes e escopo
+
+Artigo independente de no-sleep-pika. A fonte sustenta a explicação do contexto; exemplos e modelo são sugestões nossas. As funções variam por produto. Não há endosso do fornecedor, e pika não recupera a memória de modelos.
+
+- [Anthropic · Effective context engineering for AI agents](https://www.anthropic.com/research/effective-context-engineering-for-ai-agents)
+
+[A IA disse “Pronto”. Por que ainda não funciona? →](https://no-sleep-pika.online/guide/pt-BR/ai-says-done-but-not-working/)
+
+Guia independente do criador de no-sleep-pika.
+
+[Dois agentes editando arquivos? Separe as pastas de trabalho. →](https://no-sleep-pika.online/guide/pt-BR/parallel-ai-agents-git-worktree/)[Markdown](https://no-sleep-pika.online/guide/pt-BR/why-ai-forgets-long-chats/index.md)
+
+
+---
+
+Source: https://no-sleep-pika.online/guide/ru/why-ai-forgets-long-chats/
+Language: ru
+
+AI GUIDE · 2026-12-02
+
+# «Я уже говорил»: почему ИИ пропускает прежние указания?
+
+Сохранённый чат не гарантирует, что каждая деталь повлияет на следующий ответ. Зафиксируйте текущую цель и подготовьте короткую передачу задачи для нового чата.
+
+## История есть, а условие потерялось?
+
+Вы просили предложение на одну страницу, а получили пять. Сначала повторите условие: «Сохрани согласованную аудиторию и сократи до страницы без новых разделов». Затем проверьте результат.
+
+Длина разговора не обязательно виновата. Возможны противоречивые указания, неясная цель, недоступные файлы или ошибка модели. Универсального числа сообщений, после которого нужен новый чат, нет.
+
+Сделайте актуальные решения заметными. Это иллюстрация идеи, а не функция приложения.
+
+## Три разных вида «памяти»
+
+Видимая история — запись, которую вы можете открыть. Текущий контекст — материал, переданный модели для этого ответа. Сохранённая память и заметки проекта — другие механизмы, зависящие от продукта. Наличие файла не означает, что ИИ его прочитал.
+
+## Почему больше текста не всегда лучше
+
+Anthropic рассматривает контекст как ограниченный ресурс и описывает сжатие, структурированные заметки и получение нужных сведений. В кратком изложении могут теряться детали, а длинный ввод может затруднять использование важного. Это не значит, что любой длинный чат провалится или все продукты обрабатывают историю одинаково.
+
+[Anthropic · Effective context engineering for AI agents](https://www.anthropic.com/research/effective-context-engineering-for-ai-agents)
+
+## Продолжать чат или открыть новый?
+
+Продолжайте, если цель прежняя и короткая поправка помогает. Новый чат полезно рассмотреть при существенной смене цели или путанице старых и новых решений. Сам перезапуск не решает проблему: передайте актуальные решения и реальные файлы либо доступные ссылки, убрав отвергнутые идеи.
+
+## Шаблон передачи задачи
+
+Этот шаблон — наш совет, а не команда продукта. Укажите текущее состояние, неизвестное и уберите секреты. Подкрепляйте «готово» файлом или проверкой, чтобы отличать план от выполненной работы.
+
+```
+Цель:
+Актуальные решения:
+Что нельзя менять:
+Выполненная работа и подтверждения:
+Оставшиеся задачи / следующий шаг:
+Файлы или доступные ссылки:
+Неизвестное / ещё не проверенное:
+До начала повтори цель и ограничения и укажи недоступные материалы.
+```
+
+## Проверьте на небольшом результате
+
+Попросите нового помощника повторить цель, ограничения и следующий шаг, указав недоступные материалы. Убедительный пересказ не доказывает чтение файлов. Попросите проверить источники и оцените небольшой результат: например, соблюдён ли объём в одну страницу.
+
+Источники и границы
+
+Независимая статья no-sleep-pika. Материал Anthropic подтверждает объяснение контекста; примеры и шаблон — наши рекомендации. Возможности продуктов различаются. Это не рекомендация поставщика ИИ, и pika не восстанавливает память модели.
+
+- [Anthropic · Effective context engineering for AI agents](https://www.anthropic.com/research/effective-context-engineering-for-ai-agents)
+
+[ИИ сказал «Готово». Почему же ничего не работает? →](https://no-sleep-pika.online/guide/ru/ai-says-done-but-not-working/)
+
+Независимое руководство от создателя no-sleep-pika.
+
+[Два ИИ редактируют файлы? Разделите рабочие папки. →](https://no-sleep-pika.online/guide/ru/parallel-ai-agents-git-worktree/)[Markdown](https://no-sleep-pika.online/guide/ru/why-ai-forgets-long-chats/index.md)
+
+
+---
+
+Source: https://no-sleep-pika.online/guide/ar/why-ai-forgets-long-chats/
+Language: ar
+
+AI GUIDE · 2026-12-02
+
+# «لقد قلت ذلك من قبل»: لماذا يفوّت الذكاء الاصطناعي التعليمات السابقة؟
+
+بقاء المحادثة محفوظة لا يضمن استخدام كل تفاصيلها في الرد التالي. حدّد الهدف الحالي وانقل مذكرة قصيرة عند بدء محادثة جديدة.
+
+## السجل موجود، فأين الشرط؟
+
+طلبت مقترحًا من صفحة واحدة فحصلت على خمس. أعد توضيح الشرط أولًا: «حافظ على الجمهور المتفق عليه واختصر إلى صفحة دون إضافة أقسام». ثم افحص النتيجة التالية.
+
+طول المحادثة ليس السبب الوحيد المحتمل؛ قد تتعارض التعليمات أو يغيب ملف أو يلتبس الهدف أو يخطئ النموذج. لا يوجد عدد موحّد من الرسائل يفرض بدء محادثة جديدة.
+
+اجعل القرارات الحالية سهلة العثور عليها. رسم توضيحي للفكرة، وليس ميزة في التطبيق.
+
+## ثلاثة أشياء تبدو كأنها ذاكرة
+
+السجل المرئي هو ما يمكنك فتحه. السياق الحالي هو المعلومات المقدمة للنموذج لإنتاج هذا الرد. الذاكرة المحفوظة وملاحظات المشروع آليات أخرى تختلف حسب المنتج. وجود ملف لا يعني أن النموذج قرأه.
+
+## لماذا لا تفيد إضافة النص دائمًا؟
+
+تصف Anthropic السياق بأنه مورد محدود، وتناقش التلخيص والملاحظات المنظمة وجلب المعلومات ذات الصلة. قد يُسقط الملخص تفاصيل، وقد يصعب استخدام المهم وسط مدخل طويل. هذا لا يعني أن كل محادثة طويلة تفشل أو أن المنتجات تعالج السجل بالطريقة نفسها.
+
+[Anthropic · Effective context engineering for AI agents](https://www.anthropic.com/research/effective-context-engineering-for-ai-agents)
+
+## هل تواصل أم تبدأ محادثة جديدة؟
+
+واصل إذا بقي الهدف نفسه وأفاد تصحيح قصير. فكّر في محادثة جديدة إذا تغيّر الهدف كثيرًا أو اختلطت القرارات القديمة بالجديدة. البدء من جديد وحده لا يكفي: انقل القرارات الحالية والملفات الفعلية أو الروابط المتاحة، واحذف الأفكار المرفوضة.
+
+## مذكرة تسليم قابلة للنسخ
+
+هذا القالب اقتراح من المقال، وليس أمرًا خاصًا بمنتج. اكتب الحالة الحالية، وبيّن المجهول، واحذف الأسرار. اربط «مكتمل» بملف أو نتيجة فحص حتى لا تختلط الخطة بالعمل المنفذ.
+
+```
+الهدف:
+أحدث القرارات:
+الشروط التي لا يجب تغييرها:
+العمل المكتمل وأدلته:
+العمل المتبقي / الخطوة التالية:
+الملفات أو الروابط المتاحة:
+المجهول / ما لم يُفحص بعد:
+قبل البدء: أعد صياغة الهدف والقيود وحدد المواد التي لا تستطيع الوصول إليها.
+```
+
+## تحقّق بنتيجة صغيرة
+
+اطلب من المساعد الجديد إعادة صياغة الهدف والقيود والخطوة التالية وتحديد المواد التي لا يستطيع الوصول إليها. الملخص المقنع لا يثبت قراءة الملفات. اطلب فحصها، ثم راجع نتيجة صغيرة وفق شرط مثل الاكتفاء بصفحة واحدة.
+
+المصادر والنطاق
+
+مقال مستقل من no-sleep-pika. تدعم مادة Anthropic شرح السياق؛ الأمثلة والقالب اقتراحات تحريرية منا. تختلف وظائف المنتجات. لا توجد تزكية من مزود ذكاء اصطناعي، ولا يصلح pika ذاكرة النموذج.
+
+- [Anthropic · Effective context engineering for AI agents](https://www.anthropic.com/research/effective-context-engineering-for-ai-agents)
+
+[قال الذكاء الاصطناعي «تمّ». فلماذا لا يعمل؟ →](https://no-sleep-pika.online/guide/ar/ai-says-done-but-not-working/)
+
+دليل مستقل من مطوّر no-sleep-pika.
+
+[وكيلان يعدّلان الملفات؟ افصل مجلدات العمل. →](https://no-sleep-pika.online/guide/ar/parallel-ai-agents-git-worktree/)[Markdown](https://no-sleep-pika.online/guide/ar/why-ai-forgets-long-chats/index.md)
+
+
+---
+
+Source: https://no-sleep-pika.online/guide/vi/why-ai-forgets-long-chats/
+Language: vi
+
+AI GUIDE · 2026-12-02
+
+# “Tôi đã nói rồi mà”: vì sao AI bỏ sót yêu cầu trước đó?
+
+Lịch sử còn lưu không bảo đảm mọi chi tiết sẽ được dùng trong câu trả lời tiếp theo. Hãy chốt mục tiêu hiện tại và mang theo ghi chú bàn giao khi mở chat mới.
+
+## Lịch sử còn đó, sao yêu cầu bị bỏ sót?
+
+Bạn yêu cầu đề xuất một trang nhưng nhận được năm trang. Trước hết hãy nhắc lại: “Giữ đối tượng đọc đã thống nhất, rút còn một trang và không thêm mục mới.” Sau đó kiểm tra kết quả.
+
+Độ dài chưa chắc là nguyên nhân. Chỉ dẫn mâu thuẫn, mục tiêu mơ hồ, thiếu tệp hoặc lỗi của mô hình cũng có thể xảy ra. Không có số lượt nhắn cố định buộc mọi người phải mở chat mới.
+
+Giúp dễ tìm các quyết định hiện tại. Đây là minh họa ý tưởng, không phải tính năng ứng dụng.
+
+## Ba thứ trông giống trí nhớ
+
+Lịch sử là bản ghi bạn có thể mở. Ngữ cảnh hiện tại là thông tin được đưa cho mô hình để tạo câu trả lời này. Bộ nhớ lưu riêng hoặc ghi chú dự án là cơ chế khác, tùy sản phẩm. Tệp tồn tại không có nghĩa AI đã đọc nó.
+
+## Thêm chữ chưa chắc giải quyết được
+
+Anthropic xem ngữ cảnh là tài nguyên hữu hạn và đề cập đến tóm tắt, ghi chú có cấu trúc, truy xuất thông tin liên quan. Tóm tắt có thể bỏ mất chi tiết; đầu vào dài có thể khiến thông tin quan trọng khó được sử dụng. Không có nghĩa mọi cuộc trò chuyện dài đều thất bại hay các sản phẩm xử lý lịch sử giống nhau.
+
+[Anthropic · Effective context engineering for AI agents](https://www.anthropic.com/research/effective-context-engineering-for-ai-agents)
+
+## Tiếp tục hay mở chat mới?
+
+Cứ tiếp tục nếu mục tiêu không đổi và sửa ngắn gọn là đủ. Cân nhắc chat mới khi mục tiêu đổi nhiều hoặc quyết định cũ lẫn với mới. Mở lại không tự giải quyết: hãy gửi quyết định mới nhất, tệp thật hoặc liên kết truy cập được, bỏ ý tưởng đã loại.
+
+## Mẫu bàn giao có thể sao chép
+
+Đây là mẫu đề xuất của bài viết, không phải lệnh của sản phẩm. Ghi trạng thái hiện tại, đánh dấu điều chưa biết và bỏ thông tin bí mật. Gắn “hoàn thành” với tệp hoặc kết quả kiểm tra để phân biệt kế hoạch với việc đã làm.
+
+```
+Mục tiêu:
+Quyết định mới nhất:
+Điều kiện không được thay đổi:
+Việc đã hoàn thành và bằng chứng:
+Việc còn lại / bước tiếp theo:
+Tệp hoặc liên kết truy cập được:
+Điều chưa biết / chưa kiểm tra:
+Trước khi bắt đầu: nhắc lại mục tiêu, giới hạn và chỉ ra tài liệu không truy cập được.
+```
+
+## Kiểm tra bằng một kết quả nhỏ
+
+Yêu cầu trợ lý mới nhắc lại mục tiêu, giới hạn, bước tiếp theo và tài liệu không truy cập được. Tóm tắt nghe hợp lý không chứng minh đã đọc tệp. Hãy yêu cầu kiểm tra tài liệu và xem một kết quả nhỏ có đáp ứng điều kiện như một trang hay không.
+
+Nguồn và phạm vi
+
+Bài độc lập của no-sleep-pika. Nguồn Anthropic hỗ trợ phần giải thích ngữ cảnh; ví dụ và mẫu là đề xuất của chúng tôi. Cách hoạt động tùy sản phẩm. Đây không phải khuyến nghị của nhà cung cấp AI và pika không khôi phục trí nhớ mô hình.
+
+- [Anthropic · Effective context engineering for AI agents](https://www.anthropic.com/research/effective-context-engineering-for-ai-agents)
+
+[AI nói “Xong rồi”. Sao vẫn không chạy? →](https://no-sleep-pika.online/guide/vi/ai-says-done-but-not-working/)
+
+Hướng dẫn độc lập từ nhà phát triển no-sleep-pika.
+
+[Hai AI cùng sửa tệp? Hãy tách thư mục làm việc. →](https://no-sleep-pika.online/guide/vi/parallel-ai-agents-git-worktree/)[Markdown](https://no-sleep-pika.online/guide/vi/why-ai-forgets-long-chats/index.md)
+
+
+---
+
+Source: https://no-sleep-pika.online/guide/th/why-ai-forgets-long-chats/
+Language: th
+
+AI GUIDE · 2026-12-02
+
+# “บอกไปแล้วไง” ทำไม AI ถึงพลาดเงื่อนไขก่อนหน้า?
+
+ประวัติแชตที่ยังอยู่ไม่ได้รับประกันว่าทุกรายละเอียดจะถูกใช้ในคำตอบถัดไป สรุปเป้าหมายปัจจุบันและส่งบันทึกสั้น ๆ เมื่อเริ่มแชตใหม่
+
+## ประวัติยังอยู่ แล้วเงื่อนไขหายไปไหน?
+
+ขอข้อเสนอหนึ่งหน้าแต่ได้มาห้าหน้า ให้ย้ำเงื่อนไขก่อนว่า “คงกลุ่มผู้อ่านที่ตกลงไว้ ย่อเหลือหนึ่งหน้าโดยไม่เพิ่มหัวข้อ” แล้วตรวจผลลัพธ์ถัดไป
+
+ความยาวอาจไม่ใช่สาเหตุเดียว อาจเป็นคำสั่งขัดกัน เป้าหมายไม่ชัด ไฟล์ขาดหาย หรือโมเดลผิดพลาด ไม่มีจำนวนข้อความตายตัวที่บังคับให้ทุกคนเริ่มแชตใหม่
+
+ทำให้ค้นหาข้อสรุปปัจจุบันได้ง่าย ภาพอธิบายแนวคิด ไม่ใช่ฟีเจอร์ของแอป
+
+## แยกสามสิ่งที่ดูเหมือนความจำ
+
+ประวัติแชตคือบันทึกที่คุณเปิดดูได้ บริบทปัจจุบันคือข้อมูลที่ส่งให้โมเดลเพื่อสร้างคำตอบครั้งนี้ ส่วนความจำที่บันทึกไว้หรือโน้ตโครงการเป็นอีกกลไกหนึ่งซึ่งขึ้นอยู่กับผลิตภัณฑ์ การมีไฟล์อยู่ไม่ได้แปลว่า AI อ่านแล้ว
+
+## เพิ่มข้อความอาจไม่ช่วยเสมอไป
+
+Anthropic อธิบายว่าบริบทเป็นทรัพยากรจำกัด และกล่าวถึงการสรุป โน้ตที่เป็นระเบียบ และการดึงข้อมูลที่เกี่ยวข้อง บทสรุปอาจทำรายละเอียดตกหล่น และข้อมูลยาวอาจทำให้ใช้สาระสำคัญได้ยาก ไม่ได้แปลว่าแชตยาวทุกครั้งจะล้มเหลวหรือทุกผลิตภัณฑ์จัดการประวัติเหมือนกัน
+
+[Anthropic · Effective context engineering for AI agents](https://www.anthropic.com/research/effective-context-engineering-for-ai-agents)
+
+## คุยต่อหรือเริ่มแชตใหม่?
+
+คุยต่อได้หากเป้าหมายเดิมและการแก้สั้น ๆ ช่วยได้ พิจารณาแชตใหม่เมื่อเป้าหมายเปลี่ยนมากหรือข้อสรุปเก่าปนกับใหม่ซ้ำ ๆ แต่เริ่มใหม่อย่างเดียวไม่พอ ต้องให้ข้อสรุปล่าสุด ไฟล์จริงหรือลิงก์ที่เข้าถึงได้ และตัดแนวคิดที่ยกเลิกแล้ว
+
+## บันทึกส่งต่องานที่คัดลอกได้
+
+แม่แบบนี้เป็นข้อเสนอของบทความ ไม่ใช่คำสั่งเฉพาะผลิตภัณฑ์ ใส่สถานะปัจจุบัน ระบุสิ่งที่ไม่รู้ และลบข้อมูลลับ คำว่า “เสร็จแล้ว” ควรมีไฟล์หรือผลตรวจรองรับเพื่อแยกแผนออกจากงานที่ทำจริง
+
+```
+เป้าหมาย:
+ข้อสรุปล่าสุด:
+เงื่อนไขที่ห้ามเปลี่ยน:
+งานที่เสร็จแล้วและหลักฐาน:
+งานที่เหลือ / ขั้นต่อไป:
+ไฟล์หรือลิงก์ที่เข้าถึงได้:
+สิ่งที่ไม่รู้ / ยังไม่ได้ตรวจ:
+ก่อนเริ่ม: ทวนเป้าหมายและข้อจำกัด พร้อมแจ้งเอกสารที่เข้าถึงไม่ได้
+```
+
+## ตรวจด้วยผลลัพธ์เล็ก ๆ
+
+ให้ผู้ช่วยใหม่ทวนเป้าหมาย ข้อจำกัด ขั้นต่อไป และแจ้งเอกสารที่เข้าถึงไม่ได้ การสรุปน่าเชื่อถือไม่ใช่หลักฐานว่าอ่านไฟล์แล้ว ให้ตรวจเอกสารจริงและดูผลลัพธ์เล็ก ๆ ว่าตรงเงื่อนไข เช่น ความยาวหนึ่งหน้าหรือไม่
+
+แหล่งข้อมูลและขอบเขต
+
+บทความอิสระจาก no-sleep-pika แหล่งข้อมูล Anthropic สนับสนุนคำอธิบายบริบท ส่วนตัวอย่างและแม่แบบเป็นข้อเสนอของเรา พฤติกรรมต่างกันตามผลิตภัณฑ์ ไม่ใช่การรับรองจากผู้ให้บริการ AI และ pika ไม่ได้ซ่อมความจำของโมเดล
+
+- [Anthropic · Effective context engineering for AI agents](https://www.anthropic.com/research/effective-context-engineering-for-ai-agents)
+
+[AI บอกว่า “เสร็จแล้ว” ทำไมยังใช้งานไม่ได้? →](https://no-sleep-pika.online/guide/th/ai-says-done-but-not-working/)
+
+คู่มือ AI อิสระจากผู้สร้าง no-sleep-pika
+
+[AI สองตัวแก้ไฟล์เดียวกัน? แยกโฟลเดอร์ทำงานก่อน →](https://no-sleep-pika.online/guide/th/parallel-ai-agents-git-worktree/)[Markdown](https://no-sleep-pika.online/guide/th/why-ai-forgets-long-chats/index.md)
+
+
+---
+
+Source: https://no-sleep-pika.online/guide/ai-says-done-but-not-working/
+Language: en
+
+AI GUIDE · 2026-12-02
+
+# AI said “Done.” So why does nothing work?
+
+A completion message is a report, not proof that the result works where you need it. Separate files, execution, tests, deployment and real use—and ask for evidence at each relevant step.
+
+## First ask: what is done?
+
+Ask what “done” refers to before asking the AI to redo everything. A file may exist without having run. A local preview may work while the public website still shows the old version. The useful question is: “What did you actually verify, and where?”
+
+This is a way to check a deliverable, not a claim that every AI tool makes the same mistake. Judge the evidence against your requested outcome.
+
+A completion report and a verified result are different. Check the steps your task requires. AI-generated illustration.
+
+## Five different meanings of done
+
+Treat these as separate checkpoints: the files exist; the program runs; relevant checks pass; the intended version is deployed; the required user flow works in the target environment. Not every task needs all five. A text draft does not need deployment, while a public booking form needs more than a screenshot of local code.
+
+Passing a test means the tested conditions passed. It does not prove every browser, account, device or future input will work. A download link, a build result and an installation check answer different questions.
+
+- 1 Files created
+
+- 2 Runs locally
+
+- 3 Checks passed
+
+- 4 Deployed
+
+- 5 User flow verified
+
+## It worked there, but not here
+
+Imagine a fictional request: “Publish a form that sends me enquiries.” The AI creates the page and opens it at localhost. The form looks right, but the public page is unchanged and no mail service has been connected. The files are prepared; the requested service is not yet verified.
+
+A local address points to the machine serving that preview, not automatically to a public deployment. Account access, environment settings and external services may differ. State what is missing instead of treating those differences as a reason to repeat the whole task. Never paste private keys or passwords into a report.
+
+## Agree on the finish line first
+
+Replace “make it work” with an observable outcome. For the fictional form: “On the public URL, submit a test enquiry and verify that it reaches the agreed test destination. Report any step you could not check.” Use test data and a destination you control; a check should not contact real customers or create unwanted purchases.
+
+Agree on the required environment, the expected result and the evidence before work starts. If an external account or user approval is necessary, identify that dependency. A blocked step can be reported honestly without calling the entire result complete.
+
+## A request you can copy
+
+Copy the request below into the task. It asks for a short, inspectable report rather than a longer promise. Adapt the checkpoints to the deliverable; remove deployment for a file-only task.
+
+An image can show appearance, but it cannot by itself prove that a button saved data or a notification arrived. Ask for the observation that matches the outcome.
+
+```
+Please report these separately:
+1. Files changed and their location
+2. Where you actually ran the result
+3. Checks performed and their results
+4. Deployment status and public URL, if applicable
+5. User flow verified in that environment
+6. Anything untested, blocked or still required
+Do not call untested steps complete. Do not include secrets.
+```
+
+## When the result still fails
+
+Describe the smallest reproducible problem: which version or URL, what you did, what you expected, and what happened. Add the visible error with sensitive details removed. Ask the agent to reproduce that path and report what changed and what it checked again.
+
+Avoid restarting from scratch or reinstalling everything as the first response. Locate the first unverified checkpoint. If the agent cannot access the target device or account, keep that limitation explicit and perform the remaining check in the appropriate environment.
+
+Sources and scope
+
+This article is written by no-sleep-pika. The five checkpoints, fictional form example and copyable request are our editorial guidance, not an official standard or a guarantee.
+
+Anthropic describes cases in its long-running agent experiments where code changes or limited tests were mistaken for completion, and reports that explicit end-to-end testing helped. That evidence motivates checking observable outcomes; it does not establish that every AI product always fails in the same way.
+
+- [Anthropic · Effective harnesses for long-running agents](https://www.anthropic.com/research/effective-harnesses-for-long-running-agents)
+
+[“I already told you”: why does AI miss earlier instructions? →](https://no-sleep-pika.online/guide/why-ai-forgets-long-chats/)
+
+[How to keep your Mac awake: clamshell mode, caffeinate and pika →](https://no-sleep-pika.online/guide/keep-mac-awake/)[Markdown](https://no-sleep-pika.online/guide/ai-says-done-but-not-working/index.md)
+
+
+---
+
+Source: https://no-sleep-pika.online/guide/ko/ai-says-done-but-not-working/
+Language: ko
+
+AI GUIDE · 2026-12-02
+
+# AI가 “완료했습니다”라고 했는데, 왜 실행이 안 될까?
+
+완료 메시지만으로 내가 쓸 환경에서 동작한다는 사실까지 확인되지는 않습니다. 파일 생성·실행·테스트·배포·실사용을 나누고, 필요한 단계마다 확인한 근거를 요청해 보세요.
+
+## 먼저, 무엇이 완료됐는지 물어보세요
+
+처음부터 전부 다시 만들라고 하기 전에, “완료”가 어디까지를 뜻하는지 확인해 보세요. 파일은 만들어졌지만 실행하지 않았을 수도 있고, 내 컴퓨터의 미리보기만 바뀌고 공개 홈페이지는 그대로일 수도 있습니다. 필요한 질문은 “실제로 어디에서 무엇을 확인했나요?”입니다.
+
+모든 AI 도구가 같은 실수를 한다는 뜻은 아닙니다. 내가 요청한 결과와 AI가 확인한 근거가 맞는지 살펴보자는 이야기입니다.
+
+완료 보고와 결과 확인은 다릅니다. 내 작업에 필요한 단계를 구분해 확인하세요. AI 제작 삽화.
+
+## 완료에는 다섯 가지 단계가 있습니다
+
+파일이 생겼는지, 프로그램이 실행되는지, 필요한 검사를 통과했는지, 원하는 버전이 배포됐는지, 실제 사용할 환경에서 필요한 동작을 확인했는지는 서로 다른 단계입니다. 모든 작업에 다섯 단계가 필요한 것은 아닙니다. 글 초안에는 배포가 필요 없지만, 공개 문의 폼은 코드 화면만으로 완료를 판단하기 어렵습니다.
+
+테스트 통과는 검사한 조건에서 통과했다는 뜻입니다. 모든 브라우저·계정·기기·입력을 보장하지는 않습니다. 다운로드 링크 확인, 앱 빌드 성공, 설치 후 실행 확인도 각각 다른 질문에 답합니다.
+
+- 1 파일 생성
+
+- 2 로컬 실행
+
+- 3 검사 통과
+
+- 4 배포
+
+- 5 사용 흐름 확인
+
+## 거기서는 됐는데 여기서는 안 되는 이유
+
+가상의 예로 “문의가 도착하는 폼을 홈페이지에 올려줘”라고 요청했다고 해볼게요. AI가 파일을 만들고 localhost에서 열었습니다. 화면은 멀쩡하지만 공개 페이지는 그대로이고, 메일을 보내는 서비스도 연결되지 않았습니다. 파일 준비는 끝났지만 요청한 서비스의 동작은 아직 확인되지 않은 상태입니다.
+
+로컬 주소는 미리보기를 제공하는 컴퓨터를 가리키며, 자동으로 공개 주소가 되지는 않습니다. 계정 권한·환경 설정·외부 서비스도 다를 수 있습니다. 무엇이 빠졌는지 나눠 적어야 불필요한 재작업을 줄일 수 있습니다. 보고서에 비밀키나 비밀번호를 붙여 넣지는 마세요.
+
+## 시작 전에 끝나는 조건을 정하세요
+
+“잘되게 만들어줘” 대신 눈으로 확인할 결과를 정해 보세요. 앞의 예라면 “공개 주소에서 테스트 문의를 보내고, 정한 테스트 수신처에 도착하는지 확인해줘. 확인하지 못한 단계는 따로 적어줘”입니다. 테스트용 정보와 관리하는 수신처를 쓰고, 실제 고객에게 연락하거나 원치 않는 결제가 발생하는 검사는 피하세요.
+
+필요한 환경, 기대하는 결과, 확인할 근거를 먼저 정하면 완료의 의미가 선명해집니다. 외부 계정이나 사용자 승인이 필요하다면 그 조건도 밝혀야 합니다. 막힌 단계를 솔직히 보고하는 것과 모든 작업을 완료했다고 쓰는 것은 다릅니다.
+
+## 그대로 붙여 넣는 확인 요청
+
+아래 요청을 작업 지시에 붙여 넣어 보세요. 긴 다짐보다 짧고 확인 가능한 결과 보고를 받기 위한 양식입니다. 파일만 전달받는 작업이라면 배포 항목은 빼도 됩니다.
+
+스크린샷은 모양을 보여줄 수 있지만, 버튼을 눌러 데이터가 저장됐거나 알림이 도착했다는 확인까지 대신하지는 못합니다. 원하는 결과에 맞는 확인 내용을 요청하세요.
+
+```
+아래 항목을 구분해서 보고해 주세요.
+1. 바꾼 파일과 저장 위치
+2. 실제로 실행한 환경
+3. 수행한 검사와 결과
+4. 배포 여부와 공개 주소 — 해당하는 경우
+5. 그 환경에서 확인한 사용자 동작
+6. 확인하지 못한 부분과 남은 조건
+미확인 단계를 완료라고 쓰지 말고, 비밀정보는 넣지 마세요.
+```
+
+## 그래도 안 된다면 이렇게 알려주세요
+
+어느 버전이나 주소에서, 무엇을 눌렀고, 무엇을 기대했으며, 실제로는 어떻게 됐는지 적어 주세요. 오류 문구는 민감한 내용을 지운 뒤 함께 전달하면 좋습니다. AI에게 그 순서를 재현하고, 바꾼 내용과 다시 확인한 결과를 보고하게 하세요.
+
+처음부터 전체를 재설치하거나 새로 만드는 것보다, 확인이 끊긴 첫 단계를 찾는 편이 도움이 됩니다. AI가 실제 기기나 계정에 접근할 수 없다면 그 한계를 남기고, 해당 환경에서 마지막 확인을 진행하세요.
+
+공식 자료와 이 글의 범위
+
+이 글은 no-sleep-pika가 작성했습니다. 다섯 단계, 가상의 문의 폼 사례, 확인 요청 양식은 이해를 돕기 위한 자체 제안이며 공식 표준이나 성공 보장이 아닙니다.
+
+Anthropic은 장시간 에이전트 실험에서 코드 수정이나 제한된 테스트만으로 완료를 판단하는 사례를 설명하고, 전체 사용 흐름을 검증하도록 명시했을 때 도움이 됐다고 보고했습니다. 이 글은 그 문제의식을 참고하되, 모든 AI 제품이 항상 같은 오류를 낸다고 일반화하지 않습니다.
+
+- [Anthropic · Effective harnesses for long-running agents](https://www.anthropic.com/research/effective-harnesses-for-long-running-agents)
+
+[“아까 말했잖아” — AI는 왜 이전 말을 놓칠까? →](https://no-sleep-pika.online/guide/ko/why-ai-forgets-long-chats/)
+
+[Mac에서 맥을 잠들지 않게 하는 방법: 클램쉘·터미널·pika 비교 →](https://no-sleep-pika.online/guide/ko/keep-mac-awake/)[Markdown](https://no-sleep-pika.online/guide/ko/ai-says-done-but-not-working/index.md)
+
+
+---
+
+Source: https://no-sleep-pika.online/guide/zh-CN/ai-says-done-but-not-working/
+Language: zh-CN
+
+AI GUIDE · 2026-12-02
+
+# AI 说“完成了”，为什么还是运行不了？
+
+完成报告不等于目标环境中的运行证据。把文件、运行、测试、部署和实际操作分开检查。
+
+## 先问清楚完成了什么
+
+先别急着全部重做，问清“完成”到哪一步。文件可能已生成却没运行，本地预览可能更新而公开网站没有。关键问题是：“实际在哪里验证了什么？”这不是说所有AI都会犯同一种错误，而是让证据对应需求。
+
+完成报告与结果验证是两回事。分别确认任务需要的步骤。AI生成插画。
+
+## 完成有五个层次
+
+文件存在、程序运行、相关检查通过、目标版本部署、实际环境中的用户操作验证，是不同层次。文字草稿不需要部署，但公开表单不能只凭代码截图验收。
+
+测试通过只说明已测试的条件通过，不能保证所有浏览器、设备、账号或输入都可用。
+
+- 1 文件生成
+
+- 2 本地运行
+
+- 3 检查通过
+
+- 4 部署
+
+- 5 操作验证
+
+## 这里能用，那里不能用
+
+假设你要发布一个能收到咨询的表单。AI在localhost打开了页面，但公开页面仍旧，邮件服务也没连接。此时文件准备好了，需求结果却还没验证。
+
+本地地址不会自动变成公开地址。账号权限、设置和外部服务可能不同。列出缺失条件，不要把私钥或密码贴进报告。
+
+## 先约定完成条件
+
+把“弄好它”改成可观察的结果：“从公开网址发送测试咨询，并确认指定测试收件方收到；未验证的步骤另列。”使用测试数据和自己管理的收件方，避免联系真实客户或产生意外购买。
+
+先明确环境、结果和证据。需要外部账号或用户批准，就说明依赖，不要把受阻步骤算作完成。
+
+## 可直接复制的检查请求
+
+把下面的请求附在任务后面。只交付文件时，可以删掉部署项。
+
+截图能证明外观，却不能单独证明数据已保存或通知已到达。检查内容要匹配目标。
+
+```
+请分别报告：
+1. 修改的文件及保存位置
+2. 实际运行的环境
+3. 做过的检查和结果
+4. 部署状态及公开网址（如适用）
+5. 在该环境中验证的用户操作
+6. 未验证之处和剩余条件
+不要把未验证写成已完成，不要包含密钥等秘密信息。
+```
+
+## 仍然失败时怎么反馈
+
+反馈版本或网址、操作步骤、预期与实际结果，并附上去除敏感内容的错误信息。要求重现该路径，说明修改及重新验证的结果。
+
+不要一开始就全部重装。先找第一个尚未验证的阶段；无法访问真实设备或账号时，明确说明并在相应环境补验。
+
+资料与范围
+
+本文由no-sleep-pika撰写。五阶段、虚构表单案例和请求模板是编辑建议，不是官方标准或成功保证。
+
+Anthropic在长时间运行代理的实验中描述了有限测试后过早宣布完成的情况，以及明确要求端到端验证带来的帮助。这不能推断所有AI产品都会同样失败。
+
+- [Anthropic · Effective harnesses for long-running agents](https://www.anthropic.com/research/effective-harnesses-for-long-running-agents)
+
+[“我刚才说过了”：AI 为什么漏掉前面的要求？ →](https://no-sleep-pika.online/guide/zh-CN/why-ai-forgets-long-chats/)
+
+[让 Mac 不进入睡眠的方法：合盖模式、caffeinate 与 pika →](https://no-sleep-pika.online/guide/zh-CN/keep-mac-awake/)[Markdown](https://no-sleep-pika.online/guide/zh-CN/ai-says-done-but-not-working/index.md)
+
+
+---
+
+Source: https://no-sleep-pika.online/guide/zh-TW/ai-says-done-but-not-working/
+Language: zh-TW
+
+AI GUIDE · 2026-12-02
+
+# AI 說「完成了」，為什麼還是跑不起來？
+
+完成報告不等於目標環境中的執行證據。把檔案、執行、測試、部署和實際操作分開確認。
+
+## 先問完成了什麼
+
+先別全部重做，問清楚「完成」到哪一步。檔案可能建立了卻沒執行，本機預覽可能更新而公開網站沒有。重點是「實際在哪裡確認了什麼」。這不是說每個AI都會犯一樣的錯，而是讓證據對得上需求。
+
+完成報告與結果驗證是兩回事。分別確認任務所需的步驟。AI生成插畫。
+
+## 完成有五個層次
+
+檔案存在、程式執行、相關檢查通過、目標版本部署、實際環境的操作驗證，是不同層次。文字草稿不需要部署，但公開表單不能只靠程式碼截圖驗收。
+
+測試通過只代表測過的條件通過，不保證所有瀏覽器、裝置、帳號或輸入都適用。
+
+- 1 建立檔案
+
+- 2 本機執行
+
+- 3 檢查通過
+
+- 4 部署
+
+- 5 操作驗證
+
+## 這裡能用，那裡不能用
+
+假設你想發布能收到詢問的表單。AI在localhost開啟頁面，但公開頁面仍是舊版，寄信服務也未連接。檔案準備好了，需求結果卻還沒驗證。
+
+本機網址不會自動成為公開網址。權限、設定、外部服務可能不同。列出缺少的條件，不要將私密金鑰或密碼貼進報告。
+
+## 先約定完成條件
+
+把「弄到能用」改成可觀察的結果：「從公開網址送出測試詢問，確認指定測試收件方收到；未確認步驟另列。」使用測試資料與自己管理的收件方，避免聯絡真實客戶或產生意外購買。
+
+先約定環境、結果與證據。需要帳號或使用者核准，就說明依賴條件，不能把受阻的步驟算成完成。
+
+## 可直接複製的確認要求
+
+將下方要求附在任務後面。只交付檔案時可刪掉部署項目。
+
+截圖能顯示外觀，但無法單獨證明資料已儲存或通知已送達。確認方式要配合目標。
+
+```
+請分別回報：
+1. 修改的檔案及位置
+2. 實際執行的環境
+3. 做過的檢查與結果
+4. 部署狀態與公開網址（如適用）
+5. 在該環境驗證的使用者操作
+6. 未確認之處與剩餘條件
+不要把未驗證寫成完成，也不要包含機密資訊。
+```
+
+## 仍然失敗時如何回報
+
+回報版本或網址、操作步驟、預期與實際結果，並附上刪除敏感資訊的錯誤訊息。要求重現該流程，回報修正與重新檢查的結果。
+
+先找出第一個未驗證階段，不必立刻全部重裝。無法存取目標裝置或帳號時，保留限制說明並在適當環境補驗。
+
+資料與範圍
+
+本文由no-sleep-pika撰寫。五階段、虛構表單範例與要求模板是編輯建議，不是官方標準或成功保證。
+
+Anthropic在長時間代理實驗中描述了有限測試後過早宣告完成的情況，以及明確要求端到端驗證帶來的幫助。這不代表所有AI產品都會同樣失敗。
+
+- [Anthropic · Effective harnesses for long-running agents](https://www.anthropic.com/research/effective-harnesses-for-long-running-agents)
+
+[「我剛才說過了」：AI 為什麼漏掉前面的要求？ →](https://no-sleep-pika.online/guide/zh-TW/why-ai-forgets-long-chats/)
+
+[讓 Mac 不進入睡眠的方法：闔蓋模式、caffeinate 與 pika →](https://no-sleep-pika.online/guide/zh-TW/keep-mac-awake/)[Markdown](https://no-sleep-pika.online/guide/zh-TW/ai-says-done-but-not-working/index.md)
+
+
+---
+
+Source: https://no-sleep-pika.online/guide/ja/ai-says-done-but-not-working/
+Language: ja
+
+AI GUIDE · 2026-12-02
+
+# AIは「完了」と言ったのに、なぜ動かない？
+
+完了報告だけでは、使いたい環境で動く証拠にはなりません。ファイル、実行、テスト、公開、実際の操作を分けて確認しましょう。
+
+## 何が完了したのかを聞く
+
+全部を作り直す前に、「完了」がどこまでを指すか聞きましょう。ファイルを作っただけかもしれませんし、手元のプレビューだけが更新されたのかもしれません。「どこで何を確認したか」が大切です。すべてのAIが同じ誤りをするという話ではありません。
+
+完了報告と結果の確認は別です。必要な段階を分けて確かめましょう。AI生成イラスト。
+
+## 完了を五つに分ける
+
+ファイル作成、実行、必要なテスト、対象版の公開、実際の利用環境での操作確認は別の段階です。文章の下書きに公開作業は不要ですが、問い合わせフォームにはコードの画像以上の確認が必要です。
+
+テスト通過は検査した条件での結果です。すべてのブラウザ、端末、アカウントを保証しません。
+
+- 1 ファイル作成
+
+- 2 ローカル実行
+
+- 3 テスト通過
+
+- 4 公開
+
+- 5 操作確認
+
+## 環境が変われば結果も変わる
+
+架空の例です。「問い合わせが届くフォームを公開して」と頼んだところ、localhostで見た目だけ動きました。公開ページは古いままでメールサービスも未接続なら、ファイルはできても依頼の結果は未確認です。
+
+ローカルのアドレスは自動的に公開URLにはなりません。設定や権限の違いを記録し、報告に秘密鍵やパスワードを貼らないでください。
+
+## 先に完了条件を決める
+
+「動くように」ではなく、「公開URLからテストを送り、指定したテスト受信先で届くことを確認」と頼みます。管理できる宛先とテスト用データを使い、実際の顧客への連絡や不要な購入は避けます。
+
+必要な環境、期待する結果、確認方法を先に決めましょう。権限や承認が必要なら未完了の条件として伝えます。
+
+## コピーして使える確認依頼
+
+下の依頼を作業指示に添えてください。ファイル納品だけなら公開の項目は外せます。
+
+画面の画像だけでは、保存や通知の到着までは証明できません。期待する動作に合う確認を求めましょう。
+
+```
+次を分けて報告してください。
+1. 変更したファイルと保存先
+2. 実際に実行した環境
+3. 行った確認と結果
+4. 公開状況とURL（該当する場合）
+5. その環境で確認した利用者の操作
+6. 未確認の点と残っている条件
+未確認を完了とせず、秘密情報は含めないでください。
+```
+
+## まだ動かないときは
+
+版やURL、行った操作、期待した結果、実際の結果を伝えます。エラーは秘密情報を除いて添え、その手順の再現と修正後の再確認を依頼しましょう。
+
+すべてを再インストールする前に、最初の未確認段階を探します。対象端末やアカウントにアクセスできない場合は、その限界を明記します。
+
+資料と対象範囲
+
+no-sleep-pikaによる記事です。五段階、架空のフォーム例、依頼文は編集上の提案であり、公式規格や成功保証ではありません。
+
+Anthropicは長時間エージェントの実験で、限定的なテストだけで完了と判断する例と、利用の一連の流れを明示的に検証する効果を報告しています。すべてのAI製品への一般化はしていません。
+
+- [Anthropic · Effective harnesses for long-running agents](https://www.anthropic.com/research/effective-harnesses-for-long-running-agents)
+
+[「さっき伝えたのに」AIはなぜ前の条件を見落とす？ →](https://no-sleep-pika.online/guide/ja/why-ai-forgets-long-chats/)
+
+[Macをスリープさせない方法：クラムシェル・caffeinate・pika →](https://no-sleep-pika.online/guide/ja/keep-mac-awake/)[Markdown](https://no-sleep-pika.online/guide/ja/ai-says-done-but-not-working/index.md)
+
+
+---
+
+Source: https://no-sleep-pika.online/guide/hi/ai-says-done-but-not-working/
+Language: hi
+
+AI GUIDE · 2026-12-02
+
+# AI ने कहा “पूरा हो गया।” फिर भी काम क्यों नहीं करता?
+
+पूरा होने का संदेश इस बात का प्रमाण नहीं है कि परिणाम आपके वातावरण में चलता है। फ़ाइल, चलाना, जाँच, प्रकाशन और वास्तविक उपयोग अलग-अलग देखें।
+
+## आखिर पूरा क्या हुआ?
+
+सब कुछ दोबारा बनवाने से पहले पूछें कि “पूरा” किस चरण तक है। फ़ाइल बन गई हो, लेकिन चली न हो। स्थानीय पूर्वावलोकन बदल गया हो, पर सार्वजनिक वेबसाइट नहीं। पूछें कि वास्तव में कहाँ क्या जाँचा गया। इसका अर्थ यह नहीं कि हर AI एक जैसी गलती करता है।
+
+पूरा होने की रिपोर्ट और सत्यापित परिणाम अलग हैं। जरूरी चरण जाँचें। AI से बनाई गई चित्रकारी।
+
+## पाँच अलग जाँचें
+
+फ़ाइल बनना, प्रोग्राम चलना, संबंधित जाँचों का सफल होना, सही संस्करण का प्रकाशन और लक्ष्य वातावरण में उपयोगकर्ता की क्रिया का सत्यापन अलग चरण हैं। लेख के मसौदे को प्रकाशन जरूरी नहीं, पर सार्वजनिक फ़ॉर्म को कोड की तस्वीर से अधिक प्रमाण चाहिए।
+
+सफल परीक्षण केवल जाँची गई परिस्थितियों को बताता है, हर डिवाइस, खाते या इनपुट को नहीं।
+
+- 1 फ़ाइल बनी
+
+- 2 स्थानीय रूप से चला
+
+- 3 जाँच सफल
+
+- 4 प्रकाशित
+
+- 5 उपयोग सत्यापित
+
+## वहाँ चलता है, यहाँ नहीं
+
+एक काल्पनिक उदाहरण: आपने संपर्क संदेश पाने वाला फ़ॉर्म प्रकाशित करने को कहा। AI ने localhost पर पेज खोल दिया, पर सार्वजनिक पेज पुराना है और ईमेल सेवा जुड़ी नहीं। फ़ाइलें तैयार हैं, माँगा गया परिणाम अभी सत्यापित नहीं है।
+
+स्थानीय पता अपने-आप सार्वजनिक नहीं बनता। अनुमतियाँ, सेटिंग और बाहरी सेवाएँ अलग हो सकती हैं। कमी बताएँ, लेकिन पासवर्ड या निजी कुंजी रिपोर्ट में न डालें।
+
+## पहले तय करें पूरा होने की शर्त
+
+देख सकने योग्य परिणाम तय करें: “सार्वजनिक URL से परीक्षण संदेश भेजें और तय किए गए परीक्षण प्राप्तकर्ता तक पहुँचने की पुष्टि करें।” परीक्षण डेटा और अपने नियंत्रण वाले पते उपयोग करें; असली ग्राहकों को संदेश या अनचाही खरीद न हो।
+
+वातावरण, परिणाम और प्रमाण पहले तय करें। खाते तक पहुँच या अनुमति बाकी हो तो उसे बाकी शर्त बताएँ।
+
+## कॉपी करने योग्य अनुरोध
+
+नीचे का अनुरोध अपने काम के अनुसार बदलें। केवल फ़ाइल चाहिए तो प्रकाशन वाला बिंदु हटा दें।
+
+स्क्रीनशॉट रूप दिखा सकता है, लेकिन अकेला यह साबित नहीं करता कि डेटा सेव हुआ या सूचना पहुँची।
+
+```
+कृपया अलग-अलग बताएँ:
+1. बदली गई फ़ाइलें और उनका स्थान
+2. वास्तव में चलाने का वातावरण
+3. की गई जाँचें और परिणाम
+4. प्रकाशन की स्थिति और सार्वजनिक URL, यदि लागू हो
+5. उस वातावरण में सत्यापित उपयोगकर्ता क्रिया
+6. बिना जाँचे हिस्से और बाकी शर्तें
+बिना जाँचे चरण को पूरा न कहें। गोपनीय जानकारी न दें।
+```
+
+## फिर भी समस्या हो तो
+
+संस्करण या URL, किए गए कदम, अपेक्षित और वास्तविक परिणाम बताएँ। त्रुटि संदेश से संवेदनशील जानकारी हटा दें। उसी क्रम को दोहराने और सुधार के बाद फिर जाँचने को कहें।
+
+सब कुछ फिर से स्थापित करने से पहले पहला बिना जाँचा चरण खोजें। AI को लक्ष्य खाते या डिवाइस की पहुँच न हो तो सीमा स्पष्ट रखें और सही वातावरण में बाकी जाँच करें।
+
+स्रोत और दायरा
+
+लेख no-sleep-pika का है। पाँच चरण, काल्पनिक उदाहरण और अनुरोध हमारे संपादकीय सुझाव हैं, आधिकारिक मानक या गारंटी नहीं।
+
+Anthropic ने लंबे एजेंट प्रयोगों में सीमित परीक्षण के बाद जल्द पूरा घोषित करने के उदाहरण और पूरे उपयोग क्रम की स्पष्ट जाँच का लाभ बताया। इसे सभी AI उत्पादों पर लागू नहीं माना जा सकता।
+
+- [Anthropic · Effective harnesses for long-running agents](https://www.anthropic.com/research/effective-harnesses-for-long-running-agents)
+
+[“मैंने पहले ही बताया था”: AI पुरानी शर्त क्यों भूल जाता है? →](https://no-sleep-pika.online/guide/hi/why-ai-forgets-long-chats/)
+
+[Mac को स्लीप में जाने से कैसे रोकें: क्लैमशेल, caffeinate और pika →](https://no-sleep-pika.online/guide/hi/keep-mac-awake/)[Markdown](https://no-sleep-pika.online/guide/hi/ai-says-done-but-not-working/index.md)
+
+
+---
+
+Source: https://no-sleep-pika.online/guide/id/ai-says-done-but-not-working/
+Language: id
+
+AI GUIDE · 2026-12-02
+
+# AI bilang “Selesai”. Mengapa tetap tidak berjalan?
+
+Laporan selesai bukan bukti hasil bekerja di lingkungan Anda. Pisahkan berkas, menjalankan, pengujian, publikasi, dan penggunaan nyata.
+
+## Apa yang sudah selesai?
+
+Sebelum mengulang semuanya, tanyakan arti “selesai”. Berkas bisa sudah dibuat tetapi belum dijalankan. Pratinjau lokal mungkin berubah sementara situs publik masih lama. Tanyakan apa yang benar-benar diperiksa dan di mana. Tidak semua AI melakukan kesalahan yang sama.
+
+Laporan selesai berbeda dari hasil terverifikasi. Periksa tahap yang diperlukan. Ilustrasi buatan AI.
+
+## Lima pemeriksaan berbeda
+
+Pembuatan berkas, eksekusi, pengujian relevan, publikasi versi yang dituju, dan verifikasi alur pengguna adalah tahap berbeda. Draf tulisan tidak memerlukan publikasi; formulir publik membutuhkan lebih dari tangkapan layar kode.
+
+Uji yang lolos hanya membuktikan kondisi yang diuji, bukan semua perangkat, akun, atau masukan.
+
+- 1 Berkas dibuat
+
+- 2 Jalan lokal
+
+- 3 Uji lolos
+
+- 4 Dipublikasikan
+
+- 5 Alur diverifikasi
+
+## Berjalan di sana, gagal di sini
+
+Contoh fiktif: Anda meminta formulir pengiriman pertanyaan. AI membukanya di localhost, tetapi situs publik belum berubah dan layanan email belum terhubung. Berkas siap, hasil yang diminta belum diverifikasi.
+
+Alamat lokal tidak otomatis menjadi alamat publik. Izin, pengaturan, dan layanan luar dapat berbeda. Sebutkan yang kurang tanpa menempelkan kata sandi atau kunci pribadi.
+
+## Sepakati hasil sejak awal
+
+Tetapkan hasil yang terlihat: “Kirim pertanyaan uji dari URL publik dan pastikan sampai ke penerima uji yang disepakati.” Gunakan data dan tujuan yang Anda kelola, tanpa menghubungi pelanggan sungguhan atau membuat pembelian tak diinginkan.
+
+Sepakati lingkungan, hasil, dan bukti. Akses atau persetujuan yang belum tersedia harus dinyatakan sebagai syarat tersisa.
+
+## Permintaan siap salin
+
+Sesuaikan permintaan di bawah. Hapus publikasi bila hanya membutuhkan berkas.
+
+Gambar menunjukkan tampilan, tetapi tidak sendirian membuktikan penyimpanan data atau penerimaan notifikasi.
+
+```
+Laporkan secara terpisah:
+1. Berkas yang diubah dan lokasinya
+2. Lingkungan tempat hasil benar-benar dijalankan
+3. Pemeriksaan dan hasilnya
+4. Status publikasi dan URL publik jika relevan
+5. Alur pengguna yang diverifikasi di sana
+6. Hal yang belum diuji dan syarat yang tersisa
+Jangan menyebut langkah belum diuji sebagai selesai. Jangan sertakan rahasia.
+```
+
+## Jika masih gagal
+
+Sebutkan versi atau URL, langkah, hasil yang diharapkan, dan hasil sebenarnya. Hapus data sensitif dari pesan kesalahan. Minta agen mengulang alur itu serta melaporkan perbaikan dan pemeriksaan ulang.
+
+Cari tahap pertama yang belum diperiksa sebelum memasang ulang semuanya. Jika akun atau perangkat tujuan tidak dapat diakses AI, nyatakan batasnya dan lakukan pemeriksaan di lingkungan yang tepat.
+
+Sumber dan cakupan
+
+Artikel oleh no-sleep-pika. Lima tahap, contoh fiktif, dan templat merupakan saran editorial, bukan standar resmi atau jaminan.
+
+Anthropic menjelaskan eksperimen agen yang terlalu cepat menganggap tugas selesai setelah pengujian terbatas serta manfaat meminta pengujian menyeluruh. Ini tidak berarti semua produk AI gagal dengan cara sama.
+
+- [Anthropic · Effective harnesses for long-running agents](https://www.anthropic.com/research/effective-harnesses-for-long-running-agents)
+
+[“Tadi sudah saya bilang”: mengapa AI melewatkan instruksi lama? →](https://no-sleep-pika.online/guide/id/why-ai-forgets-long-chats/)
+
+[Cara menjaga Mac tetap aktif: clamshell, caffeinate, dan pika →](https://no-sleep-pika.online/guide/id/keep-mac-awake/)[Markdown](https://no-sleep-pika.online/guide/id/ai-says-done-but-not-working/index.md)
+
+
+---
+
+Source: https://no-sleep-pika.online/guide/es/ai-says-done-but-not-working/
+Language: es
+
+AI GUIDE · 2026-12-02
+
+# La IA dijo «Terminado». ¿Por qué no funciona?
+
+Un mensaje de finalización no demuestra que el resultado funcione en tu entorno. Separa archivos, ejecución, pruebas, publicación y uso real.
+
+## ¿Qué está terminado?
+
+Antes de rehacerlo todo, pregunta qué significa «terminado». Puede haber archivos sin ejecutar o una vista local actualizada mientras la web pública sigue igual. Pregunta dónde se verificó cada resultado. No todas las herramientas de IA cometen el mismo error.
+
+Informar de la finalización y verificar el resultado son cosas distintas. Comprueba los pasos necesarios. Ilustración generada con IA.
+
+## Cinco comprobaciones distintas
+
+Distingue crear archivos, ejecutar, superar pruebas pertinentes, publicar la versión correcta y comprobar el uso en el entorno de destino. Un borrador no necesita publicación; un formulario público necesita más que una captura del código.
+
+Una prueba superada cubre sus condiciones, no todos los dispositivos, cuentas o entradas posibles.
+
+- 1 Archivos
+
+- 2 Ejecución local
+
+- 3 Pruebas
+
+- 4 Publicación
+
+- 5 Uso verificado
+
+## Aquí funciona, allí no
+
+Ejemplo ficticio: pides publicar un formulario de consultas. La IA lo abre en localhost, pero la web pública no cambia y falta conectar el correo. Los archivos están preparados; el servicio solicitado aún no está verificado.
+
+Una dirección local no es automáticamente pública. Permisos, configuración y servicios externos pueden diferir. Identifica lo pendiente sin compartir contraseñas ni claves privadas.
+
+## Define el resultado antes
+
+Define un resultado observable: «Envía una consulta de prueba desde la URL pública y confirma su llegada al destinatario de prueba acordado». Usa datos de prueba y destinos que controles, sin contactar clientes reales ni efectuar compras involuntarias.
+
+Aclara entorno, resultado y evidencia. Si falta acceso o aprobación, informa del bloqueo en lugar de declarar todo terminado.
+
+## Una petición para copiar
+
+Copia la petición siguiente y elimina los pasos que no correspondan. Una entrega de archivos no necesita publicación.
+
+Una captura muestra la apariencia, pero no prueba por sí sola que se guardaran datos o llegara una notificación.
+
+```
+Informa por separado:
+1. Archivos modificados y ubicación
+2. Entorno donde lo ejecutaste
+3. Comprobaciones y resultados
+4. Publicación y URL pública, si corresponde
+5. Recorrido del usuario verificado allí
+6. Lo no comprobado y las condiciones pendientes
+No des por terminado lo no verificado. No incluyas secretos.
+```
+
+## Si sigue fallando
+
+Indica versión o URL, pasos, resultado esperado y resultado observado. Adjunta el error sin información sensible. Pide reproducir ese recorrido y explicar la corrección y las nuevas comprobaciones.
+
+Busca el primer paso no verificado antes de reinstalar todo. Si la IA no accede a la cuenta o dispositivo real, declara esa limitación y comprueba allí lo pendiente.
+
+Fuentes y alcance
+
+Artículo de no-sleep-pika. Los cinco pasos, el ejemplo ficticio y la plantilla son propuestas editoriales, no normas oficiales ni garantías.
+
+Anthropic documentó en sus experimentos agentes que daban por terminado el trabajo tras pruebas limitadas, y la utilidad de pedir comprobaciones de extremo a extremo. No demuestra que todos los productos de IA fallen igual.
+
+- [Anthropic · Effective harnesses for long-running agents](https://www.anthropic.com/research/effective-harnesses-for-long-running-agents)
+
+[«Ya te lo dije»: ¿por qué la IA pasa por alto instrucciones anteriores? →](https://no-sleep-pika.online/guide/es/why-ai-forgets-long-chats/)
+
+[Cómo evitar que tu Mac se duerma: modo cerrado, caffeinate y pika →](https://no-sleep-pika.online/guide/es/keep-mac-awake/)[Markdown](https://no-sleep-pika.online/guide/es/ai-says-done-but-not-working/index.md)
+
+
+---
+
+Source: https://no-sleep-pika.online/guide/fr/ai-says-done-but-not-working/
+Language: fr
+
+AI GUIDE · 2026-12-02
+
+# L’IA dit « Terminé ». Alors pourquoi rien ne fonctionne ?
+
+Un compte rendu ne prouve pas que le résultat fonctionne dans votre environnement. Distinguez fichiers, exécution, tests, mise en ligne et usage réel.
+
+## Qu’est-ce qui est terminé ?
+
+Avant de tout refaire, demandez ce que « terminé » couvre. Un fichier peut exister sans avoir été exécuté. L’aperçu local peut être à jour alors que le site public ne l’est pas. Demandez où et comment le résultat a été vérifié. Il ne s’agit pas d’attribuer la même erreur à toutes les IA.
+
+Un rapport de fin et un résultat vérifié sont différents. Vérifiez les étapes nécessaires. Illustration générée par IA.
+
+## Cinq vérifications différentes
+
+Séparez création des fichiers, exécution, tests pertinents, publication de la bonne version et vérification du parcours dans l’environnement cible. Un brouillon ne nécessite pas de publication ; un formulaire public exige plus qu’une capture du code.
+
+Un test réussi couvre les conditions testées, pas tous les appareils, comptes ou cas possibles.
+
+- 1 Fichiers créés
+
+- 2 Exécution locale
+
+- 3 Tests réussis
+
+- 4 Mise en ligne
+
+- 5 Usage vérifié
+
+## Cela marche ici, mais pas là
+
+Exemple fictif : vous demandez un formulaire qui vous transmet les demandes. L’IA l’ouvre sur localhost, mais le site public n’a pas changé et le service de courrier reste déconnecté. Les fichiers sont prêts ; le service demandé n’est pas vérifié.
+
+Une adresse locale n’est pas automatiquement publique. Les autorisations, réglages et services externes peuvent différer. Listez les manques sans divulguer mots de passe ou clés privées.
+
+## Définir le résultat attendu
+
+Précisez un résultat observable : « Envoyez une demande de test depuis l’URL publique et vérifiez sa réception à la destination de test convenue. » Utilisez des données et destinataires de test maîtrisés, sans contacter de vrais clients ni déclencher d’achat involontaire.
+
+Convenez de l’environnement et des preuves. Une autorisation manquante doit rester une condition à remplir, pas une étape déclarée terminée.
+
+## Une demande à copier
+
+Adaptez la demande ci-dessous au livrable. Supprimez la publication si vous attendez seulement un fichier.
+
+Une capture montre l’apparence, mais ne prouve pas à elle seule l’enregistrement de données ou l’arrivée d’une notification.
+
+```
+Présentez séparément :
+1. Les fichiers modifiés et leur emplacement
+2. L’environnement d’exécution réel
+3. Les vérifications et leurs résultats
+4. La mise en ligne et son URL, si applicable
+5. Le parcours utilisateur vérifié sur cet environnement
+6. Les éléments non vérifiés et les conditions restantes
+Ne déclarez pas terminée une étape non vérifiée. Aucun secret dans le rapport.
+```
+
+## Si le problème persiste
+
+Indiquez version ou URL, manipulations, résultat attendu et résultat obtenu. Retirez les informations sensibles du message d’erreur. Demandez de reproduire ce parcours puis de rapporter la correction et les nouvelles vérifications.
+
+Cherchez d’abord la première étape non vérifiée. Si l’IA n’accède pas au compte ou à l’appareil cible, gardez cette limite explicite et vérifiez dans le bon environnement.
+
+Sources et portée
+
+Article de no-sleep-pika. Les cinq étapes, l’exemple fictif et le modèle sont nos conseils éditoriaux, pas une norme officielle ni une garantie.
+
+Anthropic décrit dans ses expériences des déclarations de fin après des tests limités, et l’intérêt de demander une validation de bout en bout. Cela ne signifie pas que tous les produits d’IA échouent ainsi.
+
+- [Anthropic · Effective harnesses for long-running agents](https://www.anthropic.com/research/effective-harnesses-for-long-running-agents)
+
+[« Je te l’ai déjà dit » : pourquoi l’IA oublie-t-elle une consigne ? →](https://no-sleep-pika.online/guide/fr/why-ai-forgets-long-chats/)
+
+[Empêcher un Mac de se mettre en veille : écran fermé, caffeinate et pika →](https://no-sleep-pika.online/guide/fr/keep-mac-awake/)[Markdown](https://no-sleep-pika.online/guide/fr/ai-says-done-but-not-working/index.md)
+
+
+---
+
+Source: https://no-sleep-pika.online/guide/de/ai-says-done-but-not-working/
+Language: de
+
+AI GUIDE · 2026-12-02
+
+# Die KI sagt „Fertig“. Warum funktioniert es trotzdem nicht?
+
+Eine Fertigmeldung belegt noch nicht, dass das Ergebnis in deiner Umgebung läuft. Trenne Dateien, Ausführung, Tests, Veröffentlichung und tatsächliche Nutzung.
+
+## Was genau ist fertig?
+
+Frage vor einem kompletten Neustart, was „fertig“ bedeutet. Dateien können existieren, ohne gestartet worden zu sein. Die lokale Vorschau kann aktuell sein, die öffentliche Website aber nicht. Entscheidend ist, was wo geprüft wurde. Nicht jede KI macht denselben Fehler.
+
+Fertigmeldung und geprüftes Ergebnis sind verschieden. Prüfe die nötigen Schritte. KI-generierte Illustration.
+
+## Fünf getrennte Prüfschritte
+
+Unterscheide Dateierstellung, Ausführung, relevante Tests, Veröffentlichung der richtigen Version und Prüfung des Nutzerablaufs im Zielsystem. Ein Textentwurf braucht keine Bereitstellung; ein öffentliches Formular mehr als ein Codebild.
+
+Bestandene Tests bestätigen die geprüften Bedingungen, nicht alle Geräte, Konten oder Eingaben.
+
+- 1 Dateien erstellt
+
+- 2 Lokal gestartet
+
+- 3 Tests bestanden
+
+- 4 Veröffentlicht
+
+- 5 Nutzung geprüft
+
+## Hier funktioniert es, dort nicht
+
+Ein fiktives Beispiel: Ein Kontaktformular soll Nachrichten zustellen. Die KI zeigt es unter localhost, aber die öffentliche Seite ist unverändert und der Maildienst nicht verbunden. Die Dateien sind vorbereitet; das gewünschte Ergebnis ist ungeprüft.
+
+Eine lokale Adresse ist nicht automatisch öffentlich. Rechte, Einstellungen und externe Dienste können abweichen. Fehlendes benennen, ohne Passwörter oder private Schlüssel weiterzugeben.
+
+## Das Ziel vorher festlegen
+
+Vereinbare ein beobachtbares Ergebnis: „Sende über die öffentliche URL eine Testanfrage und bestätige ihren Eingang beim vereinbarten Testempfänger.“ Nutze Testdaten und kontrollierte Empfänger, ohne echte Kunden anzuschreiben oder unbeabsichtigte Käufe auszulösen.
+
+Umgebung, Ergebnis und Nachweis gehören zum Auftrag. Fehlender Zugriff oder nötige Zustimmung sind offene Bedingungen.
+
+## Eine Anfrage zum Kopieren
+
+Passe die folgende Anfrage an. Bei einer reinen Dateiabgabe entfällt die Veröffentlichung.
+
+Ein Bildschirmfoto zeigt das Aussehen, beweist aber allein weder gespeicherte Daten noch zugestellte Benachrichtigungen.
+
+```
+Bitte getrennt berichten:
+1. Geänderte Dateien und Speicherort
+2. Tatsächliche Ausführungsumgebung
+3. Durchgeführte Prüfungen und Ergebnisse
+4. Veröffentlichung und öffentliche URL, falls relevant
+5. Dort geprüfter Nutzerablauf
+6. Ungeprüftes und noch fehlende Voraussetzungen
+Ungeprüfte Schritte nicht als fertig melden. Keine Geheimnisse angeben.
+```
+
+## Wenn es weiter scheitert
+
+Nenne Version oder URL, Schritte, erwartetes und tatsächliches Ergebnis. Entferne sensible Angaben aus Fehlermeldungen. Bitte um Reproduktion des Ablaufs sowie Bericht über Änderung und erneute Prüfung.
+
+Suche zunächst den ersten ungeprüften Schritt statt alles neu zu installieren. Ohne Zugriff auf Zielgerät oder Konto muss die verbleibende Prüfung dort erfolgen.
+
+Quellen und Geltungsbereich
+
+Dieser Artikel stammt von no-sleep-pika. Die fünf Schritte, das fiktive Beispiel und die Vorlage sind redaktionelle Vorschläge, kein offizieller Standard und keine Garantie.
+
+Anthropic beschreibt aus Agentenexperimenten verfrühte Fertigmeldungen nach begrenzten Tests und den Nutzen ausdrücklich verlangter Ende-zu-Ende-Prüfungen. Das lässt sich nicht pauschal auf alle KI-Produkte übertragen.
+
+- [Anthropic · Effective harnesses for long-running agents](https://www.anthropic.com/research/effective-harnesses-for-long-running-agents)
+
+[„Das habe ich doch gesagt“: Warum übersieht KI frühere Vorgaben? →](https://no-sleep-pika.online/guide/de/why-ai-forgets-long-chats/)
+
+[Mac wach halten: Clamshell-Modus, caffeinate und pika im Vergleich →](https://no-sleep-pika.online/guide/de/keep-mac-awake/)[Markdown](https://no-sleep-pika.online/guide/de/ai-says-done-but-not-working/index.md)
+
+
+---
+
+Source: https://no-sleep-pika.online/guide/pt-BR/ai-says-done-but-not-working/
+Language: pt-BR
+
+AI GUIDE · 2026-12-02
+
+# A IA disse “Pronto”. Por que ainda não funciona?
+
+Uma mensagem de conclusão não prova que o resultado funciona no seu ambiente. Separe arquivos, execução, testes, publicação e uso real.
+
+## O que está pronto?
+
+Antes de refazer tudo, pergunte o que “pronto” significa. Arquivos podem existir sem terem sido executados. A prévia local pode mudar enquanto o site público continua antigo. Pergunte o que foi verificado e onde. Isso não significa que toda IA cometa o mesmo erro.
+
+Relatar a conclusão e verificar o resultado são coisas diferentes. Confira as etapas necessárias. Ilustração gerada por IA.
+
+## Cinco verificações diferentes
+
+Criar arquivos, executar, passar nos testes relevantes, publicar a versão pretendida e verificar o uso no destino são etapas distintas. Um rascunho não precisa de publicação; um formulário público exige mais que uma captura do código.
+
+Testes aprovados cobrem as condições testadas, não todos os dispositivos, contas ou entradas.
+
+- 1 Arquivos criados
+
+- 2 Execução local
+
+- 3 Testes aprovados
+
+- 4 Publicado
+
+- 5 Uso verificado
+
+## Funciona lá, mas não aqui
+
+Exemplo fictício: você pede um formulário que entregue mensagens. A IA abre a página em localhost, mas o site público não mudou e o serviço de e-mail não foi conectado. Os arquivos estão preparados; o resultado solicitado ainda não foi verificado.
+
+Um endereço local não se torna público automaticamente. Permissões, configurações e serviços podem diferir. Identifique o que falta sem compartilhar senhas ou chaves privadas.
+
+## Combine o resultado antes
+
+Defina um resultado observável: “Envie uma consulta de teste pela URL pública e confirme a chegada ao destinatário de teste combinado.” Use dados e destinos controlados, sem contatar clientes reais ou gerar compras indesejadas.
+
+Combine ambiente, resultado e evidência. Acesso ou aprovação pendentes devem ser informados como condições ainda necessárias.
+
+## Um pedido para copiar
+
+Adapte o pedido abaixo. Para entrega apenas de arquivos, retire o item de publicação.
+
+Uma imagem mostra aparência, mas não comprova sozinha que dados foram salvos ou uma notificação chegou.
+
+```
+Informe separadamente:
+1. Arquivos alterados e localização
+2. Ambiente onde executou de fato
+3. Verificações e resultados
+4. Publicação e URL pública, se aplicável
+5. Fluxo do usuário verificado nesse ambiente
+6. Pontos não verificados e condições pendentes
+Não marque etapas não verificadas como concluídas. Não inclua segredos.
+```
+
+## Se ainda falhar
+
+Informe versão ou URL, ações, resultado esperado e observado. Remova dados sensíveis do erro. Peça para reproduzir esse caminho e relatar a mudança e as novas verificações.
+
+Procure o primeiro ponto não verificado antes de reinstalar tudo. Sem acesso ao dispositivo ou conta de destino, mantenha a limitação explícita e confira o restante no ambiente correto.
+
+Fontes e escopo
+
+Artigo da no-sleep-pika. As etapas, o exemplo fictício e o modelo são sugestões editoriais, não um padrão oficial nem garantia.
+
+A Anthropic descreveu experimentos com agentes que anunciavam conclusão após testes limitados e a ajuda de exigir testes de ponta a ponta. Isso não prova que todos os produtos de IA falhem da mesma maneira.
+
+- [Anthropic · Effective harnesses for long-running agents](https://www.anthropic.com/research/effective-harnesses-for-long-running-agents)
+
+[“Eu já disse isso”: por que a IA perde instruções anteriores? →](https://no-sleep-pika.online/guide/pt-BR/why-ai-forgets-long-chats/)
+
+[Como manter o Mac acordado: modo clamshell, caffeinate e pika →](https://no-sleep-pika.online/guide/pt-BR/keep-mac-awake/)[Markdown](https://no-sleep-pika.online/guide/pt-BR/ai-says-done-but-not-working/index.md)
+
+
+---
+
+Source: https://no-sleep-pika.online/guide/ru/ai-says-done-but-not-working/
+Language: ru
+
+AI GUIDE · 2026-12-02
+
+# ИИ сказал «Готово». Почему же ничего не работает?
+
+Сообщение о завершении ещё не доказывает работу в вашей среде. Разделяйте файлы, запуск, проверки, публикацию и реальный пользовательский сценарий.
+
+## Что именно готово?
+
+Прежде чем всё переделывать, уточните смысл слова «готово». Файлы могли быть созданы, но не запущены; локальный просмотр обновлён, а публичный сайт — нет. Спросите, что и где действительно проверялось. Это не утверждение об одинаковых ошибках всех ИИ.
+
+Отчёт о завершении и проверенный результат — разные вещи. Проверьте нужные этапы. Иллюстрация создана ИИ.
+
+## Пять разных проверок
+
+Создание файлов, запуск, нужные тесты, публикация целевой версии и проверка пользовательского сценария — разные этапы. Черновику текста публикация не нужна, а публичной форме недостаточно снимка кода.
+
+Пройденный тест подтверждает проверенные условия, а не все устройства, аккаунты и входные данные.
+
+- 1 Файлы созданы
+
+- 2 Локальный запуск
+
+- 3 Проверки пройдены
+
+- 4 Опубликовано
+
+- 5 Сценарий проверен
+
+## Здесь работает, там — нет
+
+Вымышленный пример: вы просите опубликовать форму для получения обращений. ИИ открывает localhost, но публичная страница старая, а почтовый сервис не подключён. Файлы готовы, но требуемый результат не проверен.
+
+Локальный адрес не становится публичным автоматически. Права, настройки и внешние сервисы могут различаться. Перечислите недостающее, не передавая пароли и закрытые ключи.
+
+## Сначала определите результат
+
+Задайте наблюдаемый результат: «Отправьте тестовое обращение с публичного URL и проверьте получение согласованным тестовым адресатом». Используйте тестовые данные и свои адреса, не связывайтесь с реальными клиентами и не совершайте нежелательных покупок.
+
+Заранее определите среду, результат и доказательство. Отсутствующий доступ или согласование — оставшееся условие, а не выполненный шаг.
+
+## Запрос, который можно скопировать
+
+Адаптируйте запрос ниже. Если нужен только файл, уберите публикацию.
+
+Снимок экрана показывает внешний вид, но сам по себе не доказывает сохранение данных или доставку уведомления.
+
+```
+Сообщите отдельно:
+1. Изменённые файлы и их расположение
+2. Где результат действительно запускался
+3. Выполненные проверки и результаты
+4. Статус публикации и публичный URL, если применимо
+5. Проверенный там пользовательский сценарий
+6. Непроверенные части и оставшиеся условия
+Не называйте непроверенное завершённым. Не включайте секреты.
+```
+
+## Если ошибка осталась
+
+Сообщите версию или URL, действия, ожидаемый и фактический результат. Удалите секреты из текста ошибки. Попросите воспроизвести сценарий и описать исправление с повторной проверкой.
+
+Сначала найдите первый непроверенный этап, а не переустанавливайте всё. Если ИИ не имеет доступа к нужному устройству или аккаунту, зафиксируйте ограничение и проверьте там.
+
+Источники и рамки статьи
+
+Статья no-sleep-pika. Пять этапов, вымышленный пример и шаблон — редакционные рекомендации, не официальный стандарт и не гарантия.
+
+Anthropic описала в экспериментах преждевременные заявления о завершении после ограниченных тестов и пользу явного требования сквозной проверки. Это не доказательство одинакового поведения всех продуктов ИИ.
+
+- [Anthropic · Effective harnesses for long-running agents](https://www.anthropic.com/research/effective-harnesses-for-long-running-agents)
+
+[«Я уже говорил»: почему ИИ пропускает прежние указания? →](https://no-sleep-pika.online/guide/ru/why-ai-forgets-long-chats/)
+
+[Как не дать Mac уснуть: закрытая крышка, caffeinate и pika →](https://no-sleep-pika.online/guide/ru/keep-mac-awake/)[Markdown](https://no-sleep-pika.online/guide/ru/ai-says-done-but-not-working/index.md)
+
+
+---
+
+Source: https://no-sleep-pika.online/guide/ar/ai-says-done-but-not-working/
+Language: ar
+
+AI GUIDE · 2026-12-02
+
+# قال الذكاء الاصطناعي «تمّ». فلماذا لا يعمل؟
+
+رسالة الإنجاز ليست دليلاً على أن النتيجة تعمل في بيئتك. افصل بين الملفات والتشغيل والاختبار والنشر والاستخدام الفعلي.
+
+## ما الذي اكتمل فعلاً؟
+
+قبل طلب إعادة العمل كله، اسأل عن معنى «تمّ». ربما أُنشئت الملفات دون تشغيلها، أو تغيّرت المعاينة المحلية وبقي الموقع العام كما هو. السؤال المفيد هو: ما الذي فُحص فعلاً وأين؟ ليس المقصود أن كل أدوات الذكاء الاصطناعي ترتكب الخطأ نفسه.
+
+تقرير الإنجاز والنتيجة المتحققة مختلفان. افحص الخطوات المطلوبة. رسم مولّد بالذكاء الاصطناعي.
+
+## خمس نقاط تحقق مختلفة
+
+إنشاء الملفات، والتشغيل، واجتياز الفحوص المناسبة، ونشر النسخة المطلوبة، والتحقق من خطوات المستخدم في البيئة المستهدفة أمور مختلفة. مسودة النص لا تحتاج إلى نشر، أما النموذج العام فيحتاج إلى أكثر من صورة للشيفرة.
+
+نجاح الاختبار يخص الظروف التي اختُبرت، ولا يضمن كل الأجهزة والحسابات والمدخلات.
+
+- 1 إنشاء الملفات
+
+- 2 تشغيل محلي
+
+- 3 اجتياز الفحوص
+
+- 4 النشر
+
+- 5 التحقق من الاستخدام
+
+## يعمل هناك ولا يعمل هنا
+
+مثال افتراضي: طلبت نشر نموذج يرسل الاستفسارات إليك. فتحه الوكيل على localhost، لكن الصفحة العامة قديمة وخدمة البريد غير موصولة. الملفات جاهزة، لكن النتيجة المطلوبة لم تُتحقق بعد.
+
+العنوان المحلي لا يصبح عاماً تلقائياً. قد تختلف الصلاحيات والإعدادات والخدمات الخارجية. وضّح الناقص دون مشاركة كلمات المرور أو المفاتيح الخاصة.
+
+## حدّد النتيجة مسبقاً
+
+حدّد نتيجة قابلة للملاحظة: «أرسل استفساراً تجريبياً من الرابط العام وتحقق من وصوله إلى وجهة الاختبار المتفق عليها». استخدم بيانات ووجهات تسيطر عليها، دون مراسلة عملاء حقيقيين أو إجراء مشتريات غير مرغوبة.
+
+اتفق على البيئة والنتيجة والدليل. إذا كانت هناك موافقة أو صلاحية ناقصة، فلتبقَ شرطاً معلناً لا خطوة مكتملة.
+
+## طلب يمكنك نسخه
+
+عدّل الطلب التالي بحسب المهمة. احذف النشر إذا كانت التسليمات ملفات فقط.
+
+لقطة الشاشة تثبت المظهر، لكنها لا تثبت وحدها حفظ البيانات أو وصول الإشعار.
+
+```
+يرجى توضيح كل بند على حدة:
+1. الملفات المعدّلة ومكانها
+2. البيئة التي شُغّلت فيها النتيجة فعلياً
+3. الفحوص المنفذة ونتائجها
+4. حالة النشر والرابط العام إن كان ذلك مطلوباً
+5. خطوات المستخدم التي تحققت منها في تلك البيئة
+6. الأجزاء غير المفحوصة والشروط المتبقية
+لا تصف خطوة غير مفحوصة بأنها مكتملة، ولا تدرج أسراراً.
+```
+
+## إذا استمر الخلل
+
+اذكر النسخة أو الرابط والخطوات والنتيجة المتوقعة والفعلية. أزل المعلومات الحساسة من رسالة الخطأ. اطلب إعادة الخطوات والإبلاغ عن الإصلاح وإعادة الفحص.
+
+ابحث عن أول مرحلة غير متحققة قبل إعادة تثبيت كل شيء. إذا لم يتمكن الوكيل من الوصول إلى الجهاز أو الحساب المستهدف، فوضّح ذلك وأكمل الفحص في البيئة المناسبة.
+
+المصادر ونطاق المقال
+
+المقال من no-sleep-pika. المراحل الخمس والمثال الافتراضي والنموذج اقتراحات تحريرية، وليست معياراً رسمياً أو ضماناً.
+
+وصفت Anthropic في تجارب الوكلاء طويلة المدة إعلان الإنجاز بعد اختبارات محدودة، وفائدة طلب التحقق من الاستخدام كاملاً. لا يعني ذلك أن كل منتجات الذكاء الاصطناعي تفشل بالطريقة نفسها.
+
+- [Anthropic · Effective harnesses for long-running agents](https://www.anthropic.com/research/effective-harnesses-for-long-running-agents)
+
+[«لقد قلت ذلك من قبل»: لماذا يفوّت الذكاء الاصطناعي التعليمات السابقة؟ →](https://no-sleep-pika.online/guide/ar/why-ai-forgets-long-chats/)
+
+[كيف تمنع Mac من السكون: وضع الغطاء المغلق وcaffeinate وpika →](https://no-sleep-pika.online/guide/ar/keep-mac-awake/)[Markdown](https://no-sleep-pika.online/guide/ar/ai-says-done-but-not-working/index.md)
+
+
+---
+
+Source: https://no-sleep-pika.online/guide/vi/ai-says-done-but-not-working/
+Language: vi
+
+AI GUIDE · 2026-12-02
+
+# AI nói “Xong rồi”. Sao vẫn không chạy?
+
+Lời báo hoàn tất chưa chứng minh kết quả hoạt động trong môi trường bạn cần. Hãy tách tệp, chạy, kiểm tra, triển khai và thao tác thực tế.
+
+## Đã xong phần nào?
+
+Trước khi yêu cầu làm lại toàn bộ, hãy hỏi “xong” đến đâu. Tệp có thể được tạo nhưng chưa chạy. Bản xem trước cục bộ có thể thay đổi mà trang công khai vẫn cũ. Điều cần biết là đã kiểm tra gì, ở đâu. Không phải AI nào cũng mắc cùng một lỗi.
+
+Báo cáo hoàn tất khác với kết quả đã xác minh. Kiểm tra các bước cần thiết. Minh họa tạo bằng AI.
+
+## Năm bước kiểm chứng khác nhau
+
+Tạo tệp, chạy chương trình, qua kiểm tra cần thiết, triển khai đúng phiên bản và xác minh thao tác trong môi trường đích là các bước khác nhau. Bản nháp bài viết không cần triển khai; biểu mẫu công khai cần hơn một ảnh mã nguồn.
+
+Kiểm tra thành công chỉ xác nhận điều kiện đã thử, không bảo đảm mọi thiết bị, tài khoản hay dữ liệu nhập.
+
+- 1 Tạo tệp
+
+- 2 Chạy cục bộ
+
+- 3 Qua kiểm tra
+
+- 4 Triển khai
+
+- 5 Xác minh thao tác
+
+## Chạy ở đó, không chạy ở đây
+
+Ví dụ giả định: bạn muốn công bố biểu mẫu gửi yêu cầu đến mình. AI mở trang tại localhost, nhưng trang công khai vẫn cũ và chưa nối dịch vụ email. Tệp đã sẵn sàng, kết quả yêu cầu chưa được xác minh.
+
+Địa chỉ cục bộ không tự trở thành địa chỉ công khai. Quyền, cấu hình và dịch vụ ngoài có thể khác. Nêu điều còn thiếu, không dán mật khẩu hay khóa riêng vào báo cáo.
+
+## Thống nhất đích đến trước
+
+Đặt kết quả quan sát được: “Gửi yêu cầu thử từ URL công khai và xác nhận nơi nhận thử đã thống nhất nhận được.” Dùng dữ liệu thử và nơi nhận bạn kiểm soát; tránh liên hệ khách hàng thật hoặc tạo giao dịch ngoài ý muốn.
+
+Thống nhất môi trường, kết quả và bằng chứng. Quyền truy cập hay phê duyệt còn thiếu phải được báo là điều kiện chưa xong.
+
+## Yêu cầu có thể sao chép
+
+Điều chỉnh yêu cầu dưới đây cho công việc. Nếu chỉ nhận tệp, bỏ mục triển khai.
+
+Ảnh chụp cho thấy hình thức nhưng không tự chứng minh dữ liệu đã lưu hay thông báo đã đến.
+
+```
+Hãy báo cáo riêng:
+1. Tệp đã sửa và vị trí
+2. Môi trường thực sự đã chạy
+3. Kiểm tra đã làm và kết quả
+4. Trạng thái triển khai và URL công khai, nếu có
+5. Thao tác người dùng đã xác minh tại đó
+6. Phần chưa kiểm tra và điều kiện còn thiếu
+Không gọi bước chưa kiểm tra là hoàn tất. Không đưa thông tin bí mật.
+```
+
+## Nếu vẫn còn lỗi
+
+Nêu phiên bản hoặc URL, thao tác, kết quả mong đợi và thực tế. Xóa dữ liệu nhạy cảm khỏi lỗi. Yêu cầu tái hiện đúng luồng, báo sửa gì và kiểm tra lại ra sao.
+
+Tìm bước chưa xác minh đầu tiên trước khi cài lại mọi thứ. Nếu AI không truy cập được tài khoản hoặc thiết bị đích, ghi rõ giới hạn và kiểm tra tiếp ở môi trường phù hợp.
+
+Nguồn và phạm vi
+
+Bài viết của no-sleep-pika. Năm bước, ví dụ giả định và mẫu yêu cầu là đề xuất biên tập, không phải tiêu chuẩn chính thức hay bảo đảm.
+
+Anthropic mô tả trong thử nghiệm tác nhân dài hạn việc báo xong sau kiểm tra hạn chế và lợi ích của yêu cầu xác minh toàn bộ luồng. Điều đó không chứng minh mọi sản phẩm AI đều lỗi giống nhau.
+
+- [Anthropic · Effective harnesses for long-running agents](https://www.anthropic.com/research/effective-harnesses-for-long-running-agents)
+
+[“Tôi đã nói rồi mà”: vì sao AI bỏ sót yêu cầu trước đó? →](https://no-sleep-pika.online/guide/vi/why-ai-forgets-long-chats/)
+
+[Cách giữ Mac không ngủ: clamshell, caffeinate và pika →](https://no-sleep-pika.online/guide/vi/keep-mac-awake/)[Markdown](https://no-sleep-pika.online/guide/vi/ai-says-done-but-not-working/index.md)
+
+
+---
+
+Source: https://no-sleep-pika.online/guide/th/ai-says-done-but-not-working/
+Language: th
+
+AI GUIDE · 2026-12-02
+
+# AI บอกว่า “เสร็จแล้ว” ทำไมยังใช้งานไม่ได้?
+
+ข้อความว่าเสร็จแล้วไม่ใช่หลักฐานว่าผลงานใช้ได้ในสภาพแวดล้อมของคุณ แยกการสร้างไฟล์ การรัน การทดสอบ การเผยแพร่ และการใช้งานจริงออกจากกัน
+
+## เสร็จถึงขั้นไหนแล้ว?
+
+ก่อนสั่งทำใหม่ทั้งหมด ให้ถามว่า “เสร็จ” หมายถึงถึงขั้นไหน ไฟล์อาจถูกสร้างแต่ยังไม่เคยรัน หรือหน้าตัวอย่างในเครื่องเปลี่ยนแล้วแต่เว็บสาธารณะยังเหมือนเดิม คำถามสำคัญคือได้ตรวจอะไรจริงและที่ไหน ไม่ใช่การกล่าวว่า AI ทุกตัวผิดแบบเดียวกัน
+
+รายงานว่าเสร็จไม่ใช่ผลที่ตรวจแล้ว ตรวจขั้นตอนที่งานต้องใช้ ภาพสร้างด้วย AI
+
+## ห้าขั้นที่ต้องแยกกัน
+
+การสร้างไฟล์ การรัน การผ่านการทดสอบที่เกี่ยวข้อง การเผยแพร่รุ่นที่ต้องการ และการตรวจขั้นตอนผู้ใช้ในปลายทาง เป็นคนละขั้น ร่างบทความไม่ต้องเผยแพร่ แต่แบบฟอร์มสาธารณะต้องมีมากกว่าภาพโค้ด
+
+ผ่านการทดสอบหมายถึงผ่านเงื่อนไขที่ทดสอบ ไม่ได้รับประกันทุกอุปกรณ์ บัญชี หรือข้อมูลนำเข้า
+
+- 1 สร้างไฟล์
+
+- 2 รันในเครื่อง
+
+- 3 ผ่านการทดสอบ
+
+- 4 เผยแพร่
+
+- 5 ตรวจการใช้งาน
+
+## ใช้ได้ที่นั่น แต่ไม่ได้ที่นี่
+
+ตัวอย่างสมมติ: คุณขอเผยแพร่แบบฟอร์มที่ส่งคำถามมาหาคุณ AI เปิดหน้าใน localhost แต่หน้าสาธารณะยังเก่าและบริการอีเมลยังไม่เชื่อมต่อ ไฟล์พร้อมแล้ว แต่ผลลัพธ์ที่ขอยังไม่ได้ตรวจ
+
+ที่อยู่ในเครื่องไม่ได้กลายเป็นที่อยู่สาธารณะอัตโนมัติ สิทธิ์ การตั้งค่า และบริการภายนอกอาจต่างกัน ระบุสิ่งที่ขาดโดยไม่ส่งรหัสผ่านหรือคีย์ลับในรายงาน
+
+## ตกลงผลลัพธ์ก่อนเริ่ม
+
+กำหนดผลที่ตรวจได้ เช่น “ส่งคำถามทดสอบจาก URL สาธารณะ แล้วตรวจว่าถึงผู้รับทดสอบที่ตกลงไว้” ใช้ข้อมูลและปลายทางที่ควบคุมได้ ไม่ติดต่อผู้ใช้จริงหรือทำรายการซื้อที่ไม่ต้องการ
+
+ตกลงสภาพแวดล้อม ผลลัพธ์ และหลักฐานก่อน หากยังขาดสิทธิ์หรือการอนุมัติ ต้องรายงานเป็นเงื่อนไขที่เหลือ
+
+## คำขอที่คัดลอกได้
+
+ปรับคำขอด้านล่างให้เหมาะกับงาน ถ้ารับเพียงไฟล์ให้ตัดขั้นเผยแพร่ออก
+
+ภาพหน้าจอแสดงหน้าตา แต่ลำพังภาพไม่ยืนยันว่าบันทึกข้อมูลหรือส่งการแจ้งเตือนสำเร็จ
+
+```
+กรุณารายงานแยกกัน:
+1. ไฟล์ที่แก้และตำแหน่ง
+2. สภาพแวดล้อมที่รันจริง
+3. การตรวจที่ทำและผลลัพธ์
+4. สถานะเผยแพร่และ URL สาธารณะ ถ้าเกี่ยวข้อง
+5. ขั้นตอนผู้ใช้ที่ตรวจแล้วในสภาพแวดล้อมนั้น
+6. ส่วนที่ยังไม่ได้ตรวจและเงื่อนไขที่เหลือ
+อย่าระบุขั้นที่ยังไม่ตรวจว่าเสร็จ และอย่าใส่ข้อมูลลับ
+```
+
+## ถ้ายังมีปัญหา
+
+แจ้งรุ่นหรือ URL ขั้นตอนที่ทำ ผลที่คาดและผลจริง ลบข้อมูลละเอียดอ่อนจากข้อผิดพลาด แล้วขอให้ทำซ้ำขั้นตอนนั้นและรายงานสิ่งที่แก้กับผลตรวจใหม่
+
+หาขั้นแรกที่ยังไม่ได้ยืนยันก่อนติดตั้งใหม่ทั้งหมด หาก AI เข้าอุปกรณ์หรือบัญชีปลายทางไม่ได้ ให้ระบุข้อจำกัดและตรวจต่อในที่ที่เหมาะสม
+
+แหล่งข้อมูลและขอบเขต
+
+บทความโดย no-sleep-pika ห้าขั้น ตัวอย่างสมมติ และแม่แบบเป็นข้อเสนอด้านบรรณาธิการ ไม่ใช่มาตรฐานทางการหรือการรับประกัน
+
+Anthropic อธิบายการทดลองเอเจนต์ระยะยาวที่ประกาศเสร็จหลังทดสอบจำกัด และประโยชน์ของการขอให้ตรวจตลอดขั้นตอนใช้งาน ไม่ได้แปลว่าผลิตภัณฑ์ AI ทุกตัวจะผิดเหมือนกัน
+
+- [Anthropic · Effective harnesses for long-running agents](https://www.anthropic.com/research/effective-harnesses-for-long-running-agents)
+
+[“บอกไปแล้วไง” ทำไม AI ถึงพลาดเงื่อนไขก่อนหน้า? →](https://no-sleep-pika.online/guide/th/why-ai-forgets-long-chats/)
+
+[วิธีทำให้ Mac ไม่พักเครื่อง: clamshell, caffeinate และ pika →](https://no-sleep-pika.online/guide/th/keep-mac-awake/)[Markdown](https://no-sleep-pika.online/guide/th/ai-says-done-but-not-working/index.md)

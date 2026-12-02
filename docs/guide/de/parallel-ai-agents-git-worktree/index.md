@@ -76,6 +76,10 @@ Dieser Leitfaden vom Hersteller von no-sleep-pika folgt der offiziellen Git-Doku
 
 - [Git · git-diff](https://git-scm.com/docs/git-diff)
 
+[„Das habe ich doch gesagt“: Warum übersieht KI frühere Vorgaben? →](https://no-sleep-pika.online/guide/de/why-ai-forgets-long-chats/)
+
+[Die KI sagt „Fertig“. Warum funktioniert es trotzdem nicht? →](https://no-sleep-pika.online/guide/de/ai-says-done-but-not-working/)
+
 Vom no-sleep-pika-Entwickler verfasst; enthält unsere eigene App.
 
 [Mac wach halten: Clamshell-Modus, caffeinate und pika im Vergleich →](https://no-sleep-pika.online/guide/de/keep-mac-awake/)[Markdown](https://no-sleep-pika.online/guide/de/parallel-ai-agents-git-worktree/index.md)

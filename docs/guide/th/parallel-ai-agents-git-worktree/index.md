@@ -76,6 +76,10 @@ pika ช่วยให้ Mac ตื่นระหว่าง AI ทำงา
 
 - [Git · git-diff](https://git-scm.com/docs/git-diff)
 
+[“บอกไปแล้วไง” ทำไม AI ถึงพลาดเงื่อนไขก่อนหน้า? →](https://no-sleep-pika.online/guide/th/why-ai-forgets-long-chats/)
+
+[AI บอกว่า “เสร็จแล้ว” ทำไมยังใช้งานไม่ได้? →](https://no-sleep-pika.online/guide/th/ai-says-done-but-not-working/)
+
 เขียนโดยผู้พัฒนา no-sleep-pika และแนะนำแอปของตนเอง
 
 [วิธีทำให้ Mac ไม่พักเครื่อง: clamshell, caffeinate และ pika →](https://no-sleep-pika.online/guide/th/keep-mac-awake/)[Markdown](https://no-sleep-pika.online/guide/th/parallel-ai-agents-git-worktree/index.md)

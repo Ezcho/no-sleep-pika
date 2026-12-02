@@ -63,6 +63,8 @@ Macが処理する仕事はスリープで止まったり遅れたりします�
 
 - [Meta · Llama models](https://github.com/meta-llama/llama-models)
 
+[「さっき伝えたのに」AIはなぜ前の条件を見落とす？ →](https://no-sleep-pika.online/guide/ja/why-ai-forgets-long-chats/)
+
 [AIエージェント2つが同じファイルを編集？まず作業フォルダを分けよう →](https://no-sleep-pika.online/guide/ja/parallel-ai-agents-git-worktree/)
 
 [QRコードでMacを操作：スマホからセッション・タイマー・電源を管理 →](https://no-sleep-pika.online/guide/ja/control-mac-from-phone-qr/)

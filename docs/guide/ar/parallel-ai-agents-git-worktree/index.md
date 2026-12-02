@@ -76,6 +76,10 @@ git diff --cached
 
 - [Git · git-diff](https://git-scm.com/docs/git-diff)
 
+[«لقد قلت ذلك من قبل»: لماذا يفوّت الذكاء الاصطناعي التعليمات السابقة؟ →](https://no-sleep-pika.online/guide/ar/why-ai-forgets-long-chats/)
+
+[قال الذكاء الاصطناعي «تمّ». فلماذا لا يعمل؟ →](https://no-sleep-pika.online/guide/ar/ai-says-done-but-not-working/)
+
 مقارنة كتبها مطور no-sleep-pika وتشمل تطبيقه.
 
 [كيف تمنع Mac من السكون: وضع الغطاء المغلق وcaffeinate وpika →](https://no-sleep-pika.online/guide/ar/keep-mac-awake/)[Markdown](https://no-sleep-pika.online/guide/ar/parallel-ai-agents-git-worktree/index.md)

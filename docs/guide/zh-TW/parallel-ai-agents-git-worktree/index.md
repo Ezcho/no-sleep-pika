@@ -76,6 +76,10 @@ pika 可依工作階段設定與安全保護條件，協助本機 AI 工作時�
 
 - [Git · git-diff](https://git-scm.com/docs/git-diff)
 
+[「我剛才說過了」：AI 為什麼漏掉前面的要求？ →](https://no-sleep-pika.online/guide/zh-TW/why-ai-forgets-long-chats/)
+
+[AI 說「完成了」，為什麼還是跑不起來？ →](https://no-sleep-pika.online/guide/zh-TW/ai-says-done-but-not-working/)
+
 由 no-sleep-pika 開發者撰寫，包含自家產品。
 
 [讓 Mac 不進入睡眠的方法：闔蓋模式、caffeinate 與 pika →](https://no-sleep-pika.online/guide/zh-TW/keep-mac-awake/)[Markdown](https://no-sleep-pika.online/guide/zh-TW/parallel-ai-agents-git-worktree/index.md)

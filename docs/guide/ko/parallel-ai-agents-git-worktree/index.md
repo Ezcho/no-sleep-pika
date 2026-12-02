@@ -76,6 +76,10 @@ pika는 세션 설정과 안전 보호 조건에 따라 로컬 AI가 일하는 �
 
 - [Git · git-diff](https://git-scm.com/docs/git-diff)
 
+[“아까 말했잖아” — AI는 왜 이전 말을 놓칠까? →](https://no-sleep-pika.online/guide/ko/why-ai-forgets-long-chats/)
+
+[AI가 “완료했습니다”라고 했는데, 왜 실행이 안 될까? →](https://no-sleep-pika.online/guide/ko/ai-says-done-but-not-working/)
+
 no-sleep-pika 제작자가 작성한 자사 앱 포함 비교 안내입니다.
 
 [Mac에서 맥을 잠들지 않게 하는 방법: 클램쉘·터미널·pika 비교 →](https://no-sleep-pika.online/guide/ko/keep-mac-awake/)[Markdown](https://no-sleep-pika.online/guide/ko/parallel-ai-agents-git-worktree/index.md)

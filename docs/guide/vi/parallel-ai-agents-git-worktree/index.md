@@ -76,6 +76,10 @@ Bài viết của nhà phát triển no-sleep-pika dựa trên tài liệu Git c
 
 - [Git · git-diff](https://git-scm.com/docs/git-diff)
 
+[“Tôi đã nói rồi mà”: vì sao AI bỏ sót yêu cầu trước đó? →](https://no-sleep-pika.online/guide/vi/why-ai-forgets-long-chats/)
+
+[AI nói “Xong rồi”. Sao vẫn không chạy? →](https://no-sleep-pika.online/guide/vi/ai-says-done-but-not-working/)
+
 Do nhà phát triển no-sleep-pika viết, có giới thiệu ứng dụng của mình.
 
 [Cách giữ Mac không ngủ: clamshell, caffeinate và pika →](https://no-sleep-pika.online/guide/vi/keep-mac-awake/)[Markdown](https://no-sleep-pika.online/guide/vi/parallel-ai-agents-git-worktree/index.md)
